@@ -8,7 +8,7 @@ Given a language instruction and visual observations, RecWM predicts reasoning, 
 ## Installation
 
 ```bash
-git clone <REPOSITORY_URL> RecWM
+git clone https://github.com/F1y1113/RecWM.git
 cd RecWM
 conda env create -f environment.yml
 conda activate recwm
