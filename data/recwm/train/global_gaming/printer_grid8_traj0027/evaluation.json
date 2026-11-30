@@ -1,0 +1,789 @@
+{
+  "task": "printer_global",
+  "episode": "printer_grid8_traj0027",
+  "start_frame": 0,
+  "replay": {
+    "room_size": 8,
+    "coordinate_order": "row,col",
+    "direction_order": [
+      "east",
+      "south",
+      "west",
+      "north"
+    ],
+    "initial_state": {
+      "agent_rc": [
+        6,
+        3
+      ],
+      "direction": 3,
+      "carrying": [],
+      "objects": {
+        "printer_0": {
+          "type": "printer",
+          "position": [
+            1,
+            4
+          ],
+          "phase": "floor"
+        },
+        "table_0": {
+          "type": "table",
+          "position": [
+            3,
+            4
+          ]
+        }
+      },
+      "goal_success": false
+    },
+    "transitions": [
+      {
+        "action": {
+          "name": "forward"
+        },
+        "before": {
+          "agent_rc": [
+            6,
+            3
+          ],
+          "direction": 3,
+          "carrying": [],
+          "objects": {
+            "printer_0": {
+              "type": "printer",
+              "position": [
+                1,
+                4
+              ],
+              "phase": "floor"
+            },
+            "table_0": {
+              "type": "table",
+              "position": [
+                3,
+                4
+              ]
+            }
+          },
+          "goal_success": false
+        },
+        "after": {
+          "agent_rc": [
+            5,
+            3
+          ],
+          "direction": 3,
+          "carrying": [],
+          "objects": {
+            "printer_0": {
+              "type": "printer",
+              "position": [
+                1,
+                4
+              ],
+              "phase": "floor"
+            },
+            "table_0": {
+              "type": "table",
+              "position": [
+                3,
+                4
+              ]
+            }
+          },
+          "goal_success": false
+        }
+      },
+      {
+        "action": {
+          "name": "forward"
+        },
+        "before": {
+          "agent_rc": [
+            5,
+            3
+          ],
+          "direction": 3,
+          "carrying": [],
+          "objects": {
+            "printer_0": {
+              "type": "printer",
+              "position": [
+                1,
+                4
+              ],
+              "phase": "floor"
+            },
+            "table_0": {
+              "type": "table",
+              "position": [
+                3,
+                4
+              ]
+            }
+          },
+          "goal_success": false
+        },
+        "after": {
+          "agent_rc": [
+            4,
+            3
+          ],
+          "direction": 3,
+          "carrying": [],
+          "objects": {
+            "printer_0": {
+              "type": "printer",
+              "position": [
+                1,
+                4
+              ],
+              "phase": "floor"
+            },
+            "table_0": {
+              "type": "table",
+              "position": [
+                3,
+                4
+              ]
+            }
+          },
+          "goal_success": false
+        }
+      },
+      {
+        "action": {
+          "name": "forward"
+        },
+        "before": {
+          "agent_rc": [
+            4,
+            3
+          ],
+          "direction": 3,
+          "carrying": [],
+          "objects": {
+            "printer_0": {
+              "type": "printer",
+              "position": [
+                1,
+                4
+              ],
+              "phase": "floor"
+            },
+            "table_0": {
+              "type": "table",
+              "position": [
+                3,
+                4
+              ]
+            }
+          },
+          "goal_success": false
+        },
+        "after": {
+          "agent_rc": [
+            3,
+            3
+          ],
+          "direction": 3,
+          "carrying": [],
+          "objects": {
+            "printer_0": {
+              "type": "printer",
+              "position": [
+                1,
+                4
+              ],
+              "phase": "floor"
+            },
+            "table_0": {
+              "type": "table",
+              "position": [
+                3,
+                4
+              ]
+            }
+          },
+          "goal_success": false
+        }
+      },
+      {
+        "action": {
+          "name": "forward"
+        },
+        "before": {
+          "agent_rc": [
+            3,
+            3
+          ],
+          "direction": 3,
+          "carrying": [],
+          "objects": {
+            "printer_0": {
+              "type": "printer",
+              "position": [
+                1,
+                4
+              ],
+              "phase": "floor"
+            },
+            "table_0": {
+              "type": "table",
+              "position": [
+                3,
+                4
+              ]
+            }
+          },
+          "goal_success": false
+        },
+        "after": {
+          "agent_rc": [
+            2,
+            3
+          ],
+          "direction": 3,
+          "carrying": [],
+          "objects": {
+            "printer_0": {
+              "type": "printer",
+              "position": [
+                1,
+                4
+              ],
+              "phase": "floor"
+            },
+            "table_0": {
+              "type": "table",
+              "position": [
+                3,
+                4
+              ]
+            }
+          },
+          "goal_success": false
+        }
+      },
+      {
+        "action": {
+          "name": "forward"
+        },
+        "before": {
+          "agent_rc": [
+            2,
+            3
+          ],
+          "direction": 3,
+          "carrying": [],
+          "objects": {
+            "printer_0": {
+              "type": "printer",
+              "position": [
+                1,
+                4
+              ],
+              "phase": "floor"
+            },
+            "table_0": {
+              "type": "table",
+              "position": [
+                3,
+                4
+              ]
+            }
+          },
+          "goal_success": false
+        },
+        "after": {
+          "agent_rc": [
+            1,
+            3
+          ],
+          "direction": 3,
+          "carrying": [],
+          "objects": {
+            "printer_0": {
+              "type": "printer",
+              "position": [
+                1,
+                4
+              ],
+              "phase": "floor"
+            },
+            "table_0": {
+              "type": "table",
+              "position": [
+                3,
+                4
+              ]
+            }
+          },
+          "goal_success": false
+        }
+      },
+      {
+        "action": {
+          "name": "right"
+        },
+        "before": {
+          "agent_rc": [
+            1,
+            3
+          ],
+          "direction": 3,
+          "carrying": [],
+          "objects": {
+            "printer_0": {
+              "type": "printer",
+              "position": [
+                1,
+                4
+              ],
+              "phase": "floor"
+            },
+            "table_0": {
+              "type": "table",
+              "position": [
+                3,
+                4
+              ]
+            }
+          },
+          "goal_success": false
+        },
+        "after": {
+          "agent_rc": [
+            1,
+            3
+          ],
+          "direction": 0,
+          "carrying": [],
+          "objects": {
+            "printer_0": {
+              "type": "printer",
+              "position": [
+                1,
+                4
+              ],
+              "phase": "floor"
+            },
+            "table_0": {
+              "type": "table",
+              "position": [
+                3,
+                4
+              ]
+            }
+          },
+          "goal_success": false
+        }
+      },
+      {
+        "action": {
+          "name": "pickup_0"
+        },
+        "before": {
+          "agent_rc": [
+            1,
+            3
+          ],
+          "direction": 0,
+          "carrying": [],
+          "objects": {
+            "printer_0": {
+              "type": "printer",
+              "position": [
+                1,
+                4
+              ],
+              "phase": "floor"
+            },
+            "table_0": {
+              "type": "table",
+              "position": [
+                3,
+                4
+              ]
+            }
+          },
+          "goal_success": false
+        },
+        "after": {
+          "agent_rc": [
+            1,
+            3
+          ],
+          "direction": 0,
+          "carrying": [
+            "printer_0"
+          ],
+          "objects": {
+            "printer_0": {
+              "type": "printer",
+              "position": [
+                -1,
+                -1
+              ],
+              "phase": "carried"
+            },
+            "table_0": {
+              "type": "table",
+              "position": [
+                3,
+                4
+              ]
+            }
+          },
+          "goal_success": false
+        }
+      },
+      {
+        "action": {
+          "name": "forward"
+        },
+        "before": {
+          "agent_rc": [
+            1,
+            3
+          ],
+          "direction": 0,
+          "carrying": [
+            "printer_0"
+          ],
+          "objects": {
+            "printer_0": {
+              "type": "printer",
+              "position": [
+                -1,
+                -1
+              ],
+              "phase": "carried"
+            },
+            "table_0": {
+              "type": "table",
+              "position": [
+                3,
+                4
+              ]
+            }
+          },
+          "goal_success": false
+        },
+        "after": {
+          "agent_rc": [
+            1,
+            4
+          ],
+          "direction": 0,
+          "carrying": [
+            "printer_0"
+          ],
+          "objects": {
+            "printer_0": {
+              "type": "printer",
+              "position": [
+                -1,
+                -1
+              ],
+              "phase": "carried"
+            },
+            "table_0": {
+              "type": "table",
+              "position": [
+                3,
+                4
+              ]
+            }
+          },
+          "goal_success": false
+        }
+      },
+      {
+        "action": {
+          "name": "right"
+        },
+        "before": {
+          "agent_rc": [
+            1,
+            4
+          ],
+          "direction": 0,
+          "carrying": [
+            "printer_0"
+          ],
+          "objects": {
+            "printer_0": {
+              "type": "printer",
+              "position": [
+                -1,
+                -1
+              ],
+              "phase": "carried"
+            },
+            "table_0": {
+              "type": "table",
+              "position": [
+                3,
+                4
+              ]
+            }
+          },
+          "goal_success": false
+        },
+        "after": {
+          "agent_rc": [
+            1,
+            4
+          ],
+          "direction": 1,
+          "carrying": [
+            "printer_0"
+          ],
+          "objects": {
+            "printer_0": {
+              "type": "printer",
+              "position": [
+                -1,
+                -1
+              ],
+              "phase": "carried"
+            },
+            "table_0": {
+              "type": "table",
+              "position": [
+                3,
+                4
+              ]
+            }
+          },
+          "goal_success": false
+        }
+      },
+      {
+        "action": {
+          "name": "forward"
+        },
+        "before": {
+          "agent_rc": [
+            1,
+            4
+          ],
+          "direction": 1,
+          "carrying": [
+            "printer_0"
+          ],
+          "objects": {
+            "printer_0": {
+              "type": "printer",
+              "position": [
+                -1,
+                -1
+              ],
+              "phase": "carried"
+            },
+            "table_0": {
+              "type": "table",
+              "position": [
+                3,
+                4
+              ]
+            }
+          },
+          "goal_success": false
+        },
+        "after": {
+          "agent_rc": [
+            2,
+            4
+          ],
+          "direction": 1,
+          "carrying": [
+            "printer_0"
+          ],
+          "objects": {
+            "printer_0": {
+              "type": "printer",
+              "position": [
+                -1,
+                -1
+              ],
+              "phase": "carried"
+            },
+            "table_0": {
+              "type": "table",
+              "position": [
+                3,
+                4
+              ]
+            }
+          },
+          "goal_success": false
+        }
+      },
+      {
+        "action": {
+          "name": "drop_2"
+        },
+        "before": {
+          "agent_rc": [
+            2,
+            4
+          ],
+          "direction": 1,
+          "carrying": [
+            "printer_0"
+          ],
+          "objects": {
+            "printer_0": {
+              "type": "printer",
+              "position": [
+                -1,
+                -1
+              ],
+              "phase": "carried"
+            },
+            "table_0": {
+              "type": "table",
+              "position": [
+                3,
+                4
+              ]
+            }
+          },
+          "goal_success": false
+        },
+        "after": {
+          "agent_rc": [
+            2,
+            4
+          ],
+          "direction": 1,
+          "carrying": [],
+          "objects": {
+            "printer_0": {
+              "type": "printer",
+              "position": [
+                3,
+                4
+              ],
+              "phase": "table"
+            },
+            "table_0": {
+              "type": "table",
+              "position": [
+                3,
+                4
+              ]
+            }
+          },
+          "goal_success": false
+        }
+      },
+      {
+        "action": {
+          "name": "toggle"
+        },
+        "before": {
+          "agent_rc": [
+            2,
+            4
+          ],
+          "direction": 1,
+          "carrying": [],
+          "objects": {
+            "printer_0": {
+              "type": "printer",
+              "position": [
+                3,
+                4
+              ],
+              "phase": "table"
+            },
+            "table_0": {
+              "type": "table",
+              "position": [
+                3,
+                4
+              ]
+            }
+          },
+          "goal_success": false
+        },
+        "after": {
+          "agent_rc": [
+            2,
+            4
+          ],
+          "direction": 1,
+          "carrying": [],
+          "objects": {
+            "printer_0": {
+              "type": "printer",
+              "position": [
+                3,
+                4
+              ],
+              "phase": "on"
+            },
+            "table_0": {
+              "type": "table",
+              "position": [
+                3,
+                4
+              ]
+            }
+          },
+          "goal_success": true
+        }
+      }
+    ],
+    "frames": [
+      {
+        "sha256": "75bd264442d7fa38c0c3ca3a53b08912a342a916613cddfac067ad5a34c49547"
+      },
+      {
+        "sha256": "ce28225c62fff6afff2c6bc5f200e389d00d7de5a6497cf208f1e3d9b5c04ef1"
+      },
+      {
+        "sha256": "13be342a08bfb253cb2ca63f8dfee2d583f46e60e9efdf4d041acb08d31a4e79"
+      },
+      {
+        "sha256": "d05664213abf6e0bc3ad7d65156c2f79e0c6446e36e376e7af00645b00a3cab0"
+      },
+      {
+        "sha256": "76959373658060e1ee22bcc867390b1caf2ee4c97cf131b8055fccf43c37c413"
+      },
+      {
+        "sha256": "bbdbd68fce3bfa882eefaafe1506183636d2cf365058c276e7510105a902d1ff"
+      },
+      {
+        "sha256": "2ec990702f6420f446584969258e17e28ab112148a3cf0dce754726a27daf519"
+      },
+      {
+        "sha256": "f522d43991e92d6129b5ca0bbadde1a75061970debc043fa6c4157e09d598ee0"
+      },
+      {
+        "sha256": "a976285f38ecdb54990b64c544c0c0ad86bf63ac809e94ee1deb48a136e589af"
+      },
+      {
+        "sha256": "1c22d63e3b74032160c830ab40420e506f41c94708e32cdb535a136a4ab32ec5"
+      },
+      {
+        "sha256": "226a3991bee01b076f84391bb22043e701bf0e728a13afb2ff9f97340de3ecac"
+      },
+      {
+        "sha256": "c13e5e8ed9df499518638ea7652fd8f60fde41cd74c782c7cc919d629279503f"
+      },
+      {
+        "sha256": "c13e5e8ed9df499518638ea7652fd8f60fde41cd74c782c7cc919d629279503f"
+      }
+    ]
+  },
+  "reset": {
+    "seed": 410028,
+    "room_size": 8
+  },
+  "optimal_action_count": 12
+}

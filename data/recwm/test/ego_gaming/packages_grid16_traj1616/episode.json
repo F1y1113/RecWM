@@ -1,0 +1,215 @@
+{
+  "id": "packages_grid16_traj1616",
+  "scenario": "ego_gaming",
+  "source": "minibehavior_packages",
+  "instruction": "Open both packages where they lie. Finish when both are open.",
+  "frames": [
+    "frames/0000.png",
+    "frames/0001.png",
+    "frames/0002.png",
+    "frames/0003.png",
+    "frames/0004.png",
+    "frames/0005.png",
+    "frames/0006.png",
+    "frames/0007.png",
+    "frames/0008.png",
+    "frames/0009.png",
+    "frames/0010.png",
+    "frames/0011.png",
+    "frames/0012.png",
+    "frames/0013.png",
+    "frames/0014.png",
+    "frames/0015.png",
+    "frames/0016.png",
+    "frames/0017.png"
+  ],
+  "transitions": [
+    {
+      "current_index": 0,
+      "next_index": 1,
+      "action": "<|turn_right|>",
+      "reasoning": {
+        "scene": "The red triangle is at row 11, column 11, facing left. A package icon is visible at row 11, column 8.",
+        "progress": "I have opened 0 of the 2 packages.",
+        "next_step": "Turn right in place to face up for the next part of the route to a closed package.",
+        "prediction": "The triangle will stay at row 11, column 11 and point up. The objects remain in their cells. The highlighted area rotates right with the agent."
+      }
+    },
+    {
+      "current_index": 1,
+      "next_index": 2,
+      "action": "<|forward|>",
+      "reasoning": {
+        "scene": "The red triangle is at row 11, column 11, facing up. Package icons are visible at row 9, column 14 and row 11, column 8.",
+        "progress": "I have opened 0 of the 2 packages.",
+        "next_step": "Move forward one cell to row 10, column 11 along the route to a closed package.",
+        "prediction": "The triangle will move one cell up to row 10, column 11 and keep its heading. The highlighted area moves forward with the agent."
+      }
+    },
+    {
+      "current_index": 2,
+      "next_index": 3,
+      "action": "<|forward|>",
+      "reasoning": {
+        "scene": "The red triangle is at row 10, column 11, facing up. A package icon is visible at row 9, column 14.",
+        "progress": "I have opened 0 of the 2 packages. I last saw a package at row 11, column 8.",
+        "next_step": "Move forward one cell to row 9, column 11 along the route to a closed package.",
+        "prediction": "The triangle will move one cell up to row 9, column 11 and keep its heading. The highlighted area moves forward with the agent."
+      }
+    },
+    {
+      "current_index": 3,
+      "next_index": 4,
+      "action": "<|turn_right|>",
+      "reasoning": {
+        "scene": "The red triangle is at row 9, column 11, facing up. A package icon is visible at row 9, column 14.",
+        "progress": "I have opened 0 of the 2 packages. I last saw a package at row 11, column 8.",
+        "next_step": "Turn right in place to face right for the next part of the route to a closed package.",
+        "prediction": "The triangle will stay at row 9, column 11 and point right. The objects remain in their cells. The highlighted area rotates right with the agent."
+      }
+    },
+    {
+      "current_index": 4,
+      "next_index": 5,
+      "action": "<|forward|>",
+      "reasoning": {
+        "scene": "The red triangle is at row 9, column 11, facing right. A package icon is visible at row 9, column 14.",
+        "progress": "I have opened 0 of the 2 packages. I last saw a package at row 11, column 8.",
+        "next_step": "Move forward one cell to row 9, column 12 along the route to a closed package.",
+        "prediction": "The triangle will move one cell right to row 9, column 12 and keep its heading. The highlighted area moves forward with the agent."
+      }
+    },
+    {
+      "current_index": 5,
+      "next_index": 6,
+      "action": "<|forward|>",
+      "reasoning": {
+        "scene": "The red triangle is at row 9, column 12, facing right. A package icon is visible at row 9, column 14.",
+        "progress": "I have opened 0 of the 2 packages. I last saw a package at row 11, column 8.",
+        "next_step": "Move forward one cell to row 9, column 13 along the route to a closed package.",
+        "prediction": "The triangle will move one cell right to row 9, column 13 and keep its heading. The highlighted area moves forward with the agent."
+      }
+    },
+    {
+      "current_index": 6,
+      "next_index": 7,
+      "action": "<|open|>",
+      "reasoning": {
+        "scene": "The red triangle is at row 9, column 13, facing right. A package icon is visible at row 9, column 14.",
+        "progress": "I have opened 0 of the 2 packages. I last saw a package at row 11, column 8.",
+        "next_step": "Open the package directly in front of me where it lies.",
+        "prediction": "That package will be open. Its white icon stays in the same cell, and the triangle keeps its position and heading."
+      }
+    },
+    {
+      "current_index": 7,
+      "next_index": 8,
+      "action": "<|turn_right|>",
+      "reasoning": {
+        "scene": "The red triangle is at row 9, column 13, facing right. A package icon is visible at row 9, column 14.",
+        "progress": "I have opened 1 of the 2 packages. I last saw a package at row 11, column 8.",
+        "next_step": "Turn right in place to face down for the next part of the route to a closed package.",
+        "prediction": "The triangle will stay at row 9, column 13 and point down. The objects remain in their cells. The highlighted area rotates right with the agent."
+      }
+    },
+    {
+      "current_index": 8,
+      "next_index": 9,
+      "action": "<|forward|>",
+      "reasoning": {
+        "scene": "The red triangle is at row 9, column 13, facing down. A package icon is visible at row 9, column 14.",
+        "progress": "I have opened 1 of the 2 packages. I last saw a package at row 11, column 8.",
+        "next_step": "Move forward one cell to row 10, column 13 along the route to a closed package.",
+        "prediction": "The triangle will move one cell down to row 10, column 13 and keep its heading. The highlighted area moves forward with the agent."
+      }
+    },
+    {
+      "current_index": 9,
+      "next_index": 10,
+      "action": "<|forward|>",
+      "reasoning": {
+        "scene": "The red triangle is at row 10, column 13, facing down. No task object is visible in the highlighted area.",
+        "progress": "I have opened 1 of the 2 packages. I last saw a package at row 11, column 8.",
+        "next_step": "Move forward one cell to row 11, column 13 along the route to a closed package.",
+        "prediction": "The triangle will move one cell down to row 11, column 13 and keep its heading. The highlighted area moves forward with the agent."
+      }
+    },
+    {
+      "current_index": 10,
+      "next_index": 11,
+      "action": "<|turn_right|>",
+      "reasoning": {
+        "scene": "The red triangle is at row 11, column 13, facing down. No task object is visible in the highlighted area.",
+        "progress": "I have opened 1 of the 2 packages. I last saw a package at row 11, column 8.",
+        "next_step": "Turn right in place to face left for the next part of the route to a closed package.",
+        "prediction": "The triangle will stay at row 11, column 13 and point left. The objects remain in their cells. The highlighted area rotates right with the agent."
+      }
+    },
+    {
+      "current_index": 11,
+      "next_index": 12,
+      "action": "<|forward|>",
+      "reasoning": {
+        "scene": "The red triangle is at row 11, column 13, facing left. A package icon is visible at row 11, column 8.",
+        "progress": "I have opened 1 of the 2 packages.",
+        "next_step": "Move forward one cell to row 11, column 12 along the route to a closed package.",
+        "prediction": "The triangle will move one cell left to row 11, column 12 and keep its heading. The highlighted area moves forward with the agent."
+      }
+    },
+    {
+      "current_index": 12,
+      "next_index": 13,
+      "action": "<|forward|>",
+      "reasoning": {
+        "scene": "The red triangle is at row 11, column 12, facing left. A package icon is visible at row 11, column 8.",
+        "progress": "I have opened 1 of the 2 packages.",
+        "next_step": "Move forward one cell to row 11, column 11 along the route to a closed package.",
+        "prediction": "The triangle will move one cell left to row 11, column 11 and keep its heading. The highlighted area moves forward with the agent."
+      }
+    },
+    {
+      "current_index": 13,
+      "next_index": 14,
+      "action": "<|forward|>",
+      "reasoning": {
+        "scene": "The red triangle is at row 11, column 11, facing left. A package icon is visible at row 11, column 8.",
+        "progress": "I have opened 1 of the 2 packages.",
+        "next_step": "Move forward one cell to row 11, column 10 along the route to a closed package.",
+        "prediction": "The triangle will move one cell left to row 11, column 10 and keep its heading. The highlighted area moves forward with the agent."
+      }
+    },
+    {
+      "current_index": 14,
+      "next_index": 15,
+      "action": "<|forward|>",
+      "reasoning": {
+        "scene": "The red triangle is at row 11, column 10, facing left. A package icon is visible at row 11, column 8.",
+        "progress": "I have opened 1 of the 2 packages.",
+        "next_step": "Move forward one cell to row 11, column 9 along the route to a closed package.",
+        "prediction": "The triangle will move one cell left to row 11, column 9 and keep its heading. The highlighted area moves forward with the agent."
+      }
+    },
+    {
+      "current_index": 15,
+      "next_index": 16,
+      "action": "<|open|>",
+      "reasoning": {
+        "scene": "The red triangle is at row 11, column 9, facing left. A package icon is visible at row 11, column 8.",
+        "progress": "I have opened 1 of the 2 packages.",
+        "next_step": "Open the package directly in front of me where it lies.",
+        "prediction": "That package will be open. Its white icon stays in the same cell, and the triangle keeps its position and heading."
+      }
+    },
+    {
+      "current_index": 16,
+      "next_index": 17,
+      "action": "<|goal_reached|>",
+      "reasoning": {
+        "scene": "The red triangle is at row 11, column 9, facing left. A package icon is visible at row 11, column 8.",
+        "progress": "I have opened 2 of the 2 packages.",
+        "next_step": "Finish here with both packages open.",
+        "prediction": "The final observation repeats with the triangle and the surrounding objects in place."
+      }
+    }
+  ]
+}

@@ -1,0 +1,167 @@
+{
+  "id": "printer_grid8_traj0027",
+  "scenario": "global_gaming",
+  "source": "minibehavior_printer",
+  "instruction": "Pick up the printer from the floor, place it on the table, and turn it on.",
+  "frames": [
+    "frames/0000.png",
+    "frames/0001.png",
+    "frames/0002.png",
+    "frames/0003.png",
+    "frames/0004.png",
+    "frames/0005.png",
+    "frames/0006.png",
+    "frames/0007.png",
+    "frames/0008.png",
+    "frames/0009.png",
+    "frames/0010.png",
+    "frames/0011.png",
+    "frames/0012.png",
+    "frames/0013.png"
+  ],
+  "transitions": [
+    {
+      "current_index": 0,
+      "next_index": 1,
+      "action": "<|forward|>",
+      "reasoning": {
+        "scene": "A=[3,6] north; carry=none. The white printer is on the floor at [4,1]. The brown table includes cell [4,3].",
+        "progress": "printer_0=at [4,1]/off; table_0=[4,3].",
+        "next_step": "Move forward from [3, 6] to [3, 5], facing north.",
+        "prediction": "A=[3,5] north; the agent moves forward on the fixed map."
+      }
+    },
+    {
+      "current_index": 1,
+      "next_index": 2,
+      "action": "<|forward|>",
+      "reasoning": {
+        "scene": "A=[3,5] north; carry=none. The white printer is on the floor at [4,1]. The brown table includes cell [4,3].",
+        "progress": "printer_0=at [4,1]/off; table_0=[4,3].",
+        "next_step": "Move forward from [3, 5] to [3, 4], facing north.",
+        "prediction": "A=[3,4] north; the agent moves forward on the fixed map."
+      }
+    },
+    {
+      "current_index": 2,
+      "next_index": 3,
+      "action": "<|forward|>",
+      "reasoning": {
+        "scene": "A=[3,4] north; carry=none. The white printer is on the floor at [4,1]. The brown table includes cell [4,3].",
+        "progress": "printer_0=at [4,1]/off; table_0=[4,3].",
+        "next_step": "Move forward from [3, 4] to [3, 3], facing north.",
+        "prediction": "A=[3,3] north; the agent moves forward on the fixed map."
+      }
+    },
+    {
+      "current_index": 3,
+      "next_index": 4,
+      "action": "<|forward|>",
+      "reasoning": {
+        "scene": "A=[3,3] north; carry=none. The white printer is on the floor at [4,1]. The brown table includes cell [4,3].",
+        "progress": "printer_0=at [4,1]/off; table_0=[4,3].",
+        "next_step": "Move forward from [3, 3] to [3, 2], facing north.",
+        "prediction": "A=[3,2] north; the agent moves forward on the fixed map."
+      }
+    },
+    {
+      "current_index": 4,
+      "next_index": 5,
+      "action": "<|forward|>",
+      "reasoning": {
+        "scene": "A=[3,2] north; carry=none. The white printer is on the floor at [4,1]. The brown table includes cell [4,3].",
+        "progress": "printer_0=at [4,1]/off; table_0=[4,3].",
+        "next_step": "Move forward from [3, 2] to [3, 1], facing north.",
+        "prediction": "A=[3,1] north; the agent moves forward on the fixed map."
+      }
+    },
+    {
+      "current_index": 5,
+      "next_index": 6,
+      "action": "<|turn_right|>",
+      "reasoning": {
+        "scene": "A=[3,1] north; carry=none. The white printer is on the floor at [4,1]. The brown table includes cell [4,3].",
+        "progress": "printer_0=at [4,1]/off; table_0=[4,3].",
+        "next_step": "Turn right in place from north to east.",
+        "prediction": "A=[3,1] east; the agent turns right on the fixed map."
+      }
+    },
+    {
+      "current_index": 6,
+      "next_index": 7,
+      "action": "<|pickup_0|>",
+      "reasoning": {
+        "scene": "A=[3,1] east; carry=none. The white printer is on the floor at [4,1]. The brown table includes cell [4,3].",
+        "progress": "printer_0=at [4,1]/off; table_0=[4,3].",
+        "next_step": "Pick up printer_0 from layer 0.",
+        "prediction": "printer_0=carried; the white icon disappears from the floor."
+      }
+    },
+    {
+      "current_index": 7,
+      "next_index": 8,
+      "action": "<|forward|>",
+      "reasoning": {
+        "scene": "A=[3,1] east; carry=printer_0. The brown table includes cell [4,3].",
+        "progress": "printer_0=carried/off; table_0=[4,3].",
+        "next_step": "Move forward from [3, 1] to [4, 1], facing east.",
+        "prediction": "A=[4,1] east; the agent moves forward on the fixed map."
+      }
+    },
+    {
+      "current_index": 8,
+      "next_index": 9,
+      "action": "<|turn_right|>",
+      "reasoning": {
+        "scene": "A=[4,1] east; carry=printer_0. The brown table includes cell [4,3].",
+        "progress": "printer_0=carried/off; table_0=[4,3].",
+        "next_step": "Turn right in place from east to south.",
+        "prediction": "A=[4,1] south; the agent turns right on the fixed map."
+      }
+    },
+    {
+      "current_index": 9,
+      "next_index": 10,
+      "action": "<|forward|>",
+      "reasoning": {
+        "scene": "A=[4,1] south; carry=printer_0. The brown table includes cell [4,3].",
+        "progress": "printer_0=carried/off; table_0=[4,3].",
+        "next_step": "Move forward from [4, 1] to [4, 2], facing south.",
+        "prediction": "A=[4,2] south; the agent moves forward on the fixed map."
+      }
+    },
+    {
+      "current_index": 10,
+      "next_index": 11,
+      "action": "<|drop_2|>",
+      "reasoning": {
+        "scene": "A=[4,2] south; carry=printer_0. The brown table includes cell [4,3].",
+        "progress": "printer_0=carried/off; table_0=[4,3].",
+        "next_step": "Place printer_0 at [4, 3] on layer 2.",
+        "prediction": "printer_0=on table_0@[4,3]; the white icon appears on the tabletop."
+      }
+    },
+    {
+      "current_index": 11,
+      "next_index": 12,
+      "action": "<|toggle|>",
+      "reasoning": {
+        "scene": "A=[4,2] south; carry=none. The white printer is on the table at [4,3]. The brown table includes cell [4,3].",
+        "progress": "printer_0=on table_0/off; table_0=[4,3].",
+        "next_step": "Turn printer_0 on.",
+        "prediction": "printer_0=on; goal=true; view unchanged."
+      }
+    },
+    {
+      "current_index": 12,
+      "next_index": 13,
+      "action": "<|goal_reached|>",
+      "reasoning": {
+        "scene": "A=[4,2] south; carry=none. The white printer is on the table at [4,3]. The brown table includes cell [4,3].",
+        "progress": "printer_0=on table_0/on; table_0=[4,3].",
+        "next_step": "Stop; the task is complete.",
+        "prediction": "task complete; view unchanged."
+      }
+    }
+  ]
+}

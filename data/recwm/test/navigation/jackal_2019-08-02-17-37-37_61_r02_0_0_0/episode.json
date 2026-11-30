@@ -1,0 +1,143 @@
+{
+  "id": "jackal_2019-08-02-17-37-37_61_r02_0_0_0",
+  "scenario": "navigation",
+  "source": "ReCon",
+  "instruction": "Walk straight across the grassy lawn towards the beige house and stop near the grassy area.",
+  "frames": [
+    "frames/0000.jpg",
+    "frames/0001.jpg",
+    "frames/0002.jpg",
+    "frames/0003.jpg",
+    "frames/0004.jpg",
+    "frames/0005.jpg",
+    "frames/0006.jpg",
+    "frames/0007.jpg",
+    "frames/0008.jpg",
+    "frames/0009.jpg",
+    "frames/0010.jpg",
+    "frames/0011.jpg"
+  ],
+  "transitions": [
+    {
+      "current_index": 0,
+      "next_index": 1,
+      "action": "Move forward 0.182 meters; shift left 0.026 meters; turn left 0.158 radians.",
+      "reasoning": {
+        "scene": "The view shows a grassy lawn under a bright sun, with a beige house on the left and a long white building in the background.",
+        "progress": "This is the starting view. The agent is positioned on the grass, facing the buildings described in the instruction.",
+        "next_step": "Move forward 0.182 meters; shift left 0.026 meters; turn left 0.158 radians. This movement follows the instruction to walk straight across the grassy lawn towards the beige house and stop near the grassy area.",
+        "prediction": "The white building and grassy field shift upward and to the right, while the sun and power pole move slightly leftward."
+      }
+    },
+    {
+      "current_index": 1,
+      "next_index": 2,
+      "action": "Move forward 0.200 meters; shift left 0.004 meters; turn left 0.067 radians.",
+      "reasoning": {
+        "scene": "The view shows a grassy lawn under a bright sun, with a beige house on the left and a long white building in the background.",
+        "progress": "The view has shifted slightly, bringing the beige house closer on the left side of the frame compared to the initial view.",
+        "next_step": "Move forward 0.200 meters; shift left 0.004 meters; turn left 0.067 radians. This movement follows the instruction to walk straight across the grassy lawn towards the beige house and stop near the grassy area.",
+        "prediction": "The white building and grassy field shift noticeably toward the right edge of the frame, while the left side of the scene becomes more visible."
+      }
+    },
+    {
+      "current_index": 2,
+      "next_index": 3,
+      "action": "Move forward 0.173 meters; shift right 0.014 meters; turn right 0.051 radians.",
+      "reasoning": {
+        "scene": "The view shows a grassy lawn with a beige house on the left and a long white building in the background under a bright sun.",
+        "progress": "The view has shifted slightly, bringing the beige house closer on the left side of the frame compared to the initial view.",
+        "next_step": "Move forward 0.173 meters; shift right 0.014 meters; turn right 0.051 radians. This movement follows the instruction to walk straight across the grassy lawn towards the beige house and stop near the grassy area.",
+        "prediction": "The white building and grassy field shift slightly toward the left edge of the frame, while the sun glare remains prominent on the right."
+      }
+    },
+    {
+      "current_index": 3,
+      "next_index": 4,
+      "action": "Move forward 0.193 meters; shift right 0.025 meters; turn right 0.147 radians.",
+      "reasoning": {
+        "scene": "The view shows a grassy lawn with a beige house on the left and a long white building in the background under a bright sun.",
+        "progress": "The view has shifted slightly, with the beige house moving further to the left edge of the frame, indicating continued movement across the lawn.",
+        "next_step": "Move forward 0.193 meters; shift right 0.025 meters; turn right 0.147 radians. This movement follows the instruction to walk straight across the grassy lawn towards the beige house and stop near the grassy area.",
+        "prediction": "The white building and background fence shift toward the left edge, while more of the grassy area appears on the right."
+      }
+    },
+    {
+      "current_index": 4,
+      "next_index": 5,
+      "action": "Move forward 0.196 meters; shift right 0.018 meters; turn right 0.159 radians.",
+      "reasoning": {
+        "scene": "The view shows a grassy lawn with a beige house on the left and a long white building in the background. The sun is bright on the right.",
+        "progress": "The view has shifted slightly, with the beige house moving further to the left edge of the frame, indicating the agent is advancing across the lawn.",
+        "next_step": "Move forward 0.196 meters; shift right 0.018 meters; turn right 0.159 radians. This movement follows the instruction to walk straight across the grassy lawn towards the beige house and stop near the grassy area.",
+        "prediction": "The beige building and distant structures shift toward the left edge of the frame, while the grassy foreground moves slightly downward."
+      }
+    },
+    {
+      "current_index": 5,
+      "next_index": 6,
+      "action": "Move forward 0.204 meters; shift left 0.023 meters; turn left 0.055 radians.",
+      "reasoning": {
+        "scene": "The view shows a grassy lawn under bright sunlight with a beige house on the left and a long white building in the background. The sun is high on the right.",
+        "progress": "The view has shifted slightly, bringing the beige house on the left closer. The agent is moving across the lawn towards the buildings as instructed.",
+        "next_step": "Move forward 0.204 meters; shift left 0.023 meters; turn left 0.055 radians. This movement follows the instruction to walk straight across the grassy lawn towards the beige house and stop near the grassy area.",
+        "prediction": "The white building and distant structures shift slightly upward and to the left, while the grassy foreground remains largely consistent."
+      }
+    },
+    {
+      "current_index": 6,
+      "next_index": 7,
+      "action": "Move forward 0.217 meters; shift left 0.034 meters; turn left 0.185 radians.",
+      "reasoning": {
+        "scene": "The view shows a grassy lawn with a beige house on the left and a long white building in the background. The sun is bright in the upper right.",
+        "progress": "The view has shifted slightly, bringing the beige house closer on the left. The agent is moving across the lawn towards the buildings.",
+        "next_step": "Move forward 0.217 meters; shift left 0.034 meters; turn left 0.185 radians. This movement follows the instruction to walk straight across the grassy lawn towards the beige house and stop near the grassy area.",
+        "prediction": "The white building and grassy foreground shift toward the right edge, while more of the grassy area appears on the left."
+      }
+    },
+    {
+      "current_index": 7,
+      "next_index": 8,
+      "action": "Move forward 0.223 meters; shift right 0.004 meters; turn left 0.045 radians.",
+      "reasoning": {
+        "scene": "The view shows a grassy lawn under bright sunlight with a beige house on the left and a long white building in the background. The sun is high and to the right.",
+        "progress": "The view has shifted slightly, with the beige house moving further to the left edge of the frame, indicating the agent is advancing across the lawn.",
+        "next_step": "Move forward 0.223 meters; shift right 0.004 meters; turn left 0.045 radians. This movement follows the instruction to walk straight across the grassy lawn towards the beige house and stop near the grassy area.",
+        "prediction": "The white building and grassy field shift slightly toward the right and down, indicating a subtle change in the view."
+      }
+    },
+    {
+      "current_index": 8,
+      "next_index": 9,
+      "action": "Move forward 0.215 meters; shift right 0.017 meters; turn right 0.068 radians.",
+      "reasoning": {
+        "scene": "The view shows a grassy lawn with a beige house on the left and a long white building in the background. The sun is bright on the right.",
+        "progress": "The view has shifted slightly, bringing the beige house closer. The agent is moving across the lawn towards the buildings as instructed.",
+        "next_step": "Move forward 0.215 meters; shift right 0.017 meters; turn right 0.068 radians. This movement follows the instruction to walk straight across the grassy lawn towards the beige house and stop near the grassy area.",
+        "prediction": "The white building and background structures shift slightly toward the left edge, while the grassy foreground moves upward, indicating a subtle change in perspective."
+      }
+    },
+    {
+      "current_index": 9,
+      "next_index": 10,
+      "action": "Move forward 0.203 meters; shift right 0.025 meters; turn right 0.159 radians.",
+      "reasoning": {
+        "scene": "The view shows a grassy lawn with a beige house on the left and a long white building in the background. The sun is bright in the upper right.",
+        "progress": "The view has shifted slightly, bringing the beige house closer on the left. The agent is moving across the lawn towards the buildings.",
+        "next_step": "Move forward 0.203 meters; shift right 0.025 meters; turn right 0.159 radians. This movement follows the instruction to walk straight across the grassy lawn towards the beige house and stop near the grassy area.",
+        "prediction": "The white building and distant structures shift toward the left edge of the frame, while more of the grassy area appears on the right."
+      }
+    },
+    {
+      "current_index": 10,
+      "next_index": 11,
+      "action": "<|goal_reached|>",
+      "reasoning": {
+        "scene": "The white building and distant structures shift toward the left edge of the frame, while more of the grassy area appears on the right.",
+        "progress": "I have followed this route segment for 2.018 meters and reached its endpoint.",
+        "next_step": "End the route here without another movement.",
+        "prediction": "The camera stays in the same pose, so the scene remains unchanged."
+      }
+    }
+  ]
+}

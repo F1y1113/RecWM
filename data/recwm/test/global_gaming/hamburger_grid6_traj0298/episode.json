@@ -1,0 +1,239 @@
+{
+  "id": "hamburger_grid6_traj0298",
+  "scenario": "global_gaming",
+  "source": "minibehavior_hamburger",
+  "instruction": "Throw all 2 leftover hamburgers into the ashcan. Pick up the hamburgers from their plates and leave every plate on the countertop. Finish when all hamburgers are inside the ashcan.",
+  "frames": [
+    "frames/0000.png",
+    "frames/0001.png",
+    "frames/0002.png",
+    "frames/0003.png",
+    "frames/0004.png",
+    "frames/0005.png",
+    "frames/0006.png",
+    "frames/0007.png",
+    "frames/0008.png",
+    "frames/0009.png",
+    "frames/0010.png",
+    "frames/0011.png",
+    "frames/0012.png",
+    "frames/0013.png",
+    "frames/0014.png",
+    "frames/0015.png",
+    "frames/0016.png",
+    "frames/0017.png",
+    "frames/0018.png",
+    "frames/0019.png"
+  ],
+  "transitions": [
+    {
+      "current_index": 0,
+      "next_index": 1,
+      "action": "<|turn_left|>",
+      "reasoning": {
+        "scene": "The full 6 by 6 grid places the agent at row 2, column 2, facing up on the map. Visible objects include an ashcan at row 3, column 4, a hamburger at row 3, column 1, a hamburger at row 3, column 3, a plate at row 3, column 3 and a plate at row 3, column 1. The brown countertop is visible from row 3, column 1 to row 4, column 3.",
+        "progress": "The recorded deposit count is 0 out of the required total of 2 hamburgers. The agent is currently empty-handed, and all plates remain on the countertop rather than being transported with the food. 2 hamburgers still need to go into the ashcan.",
+        "next_step": "Turn left by one quarter-turn while staying in the same grid cell. This changes the heading for the next part of the route toward a visible hamburger on the countertop, without picking up or depositing an object.",
+        "prediction": "The agent marker will remain at row 2, column 2, but it will face left after the turn. The countertop, plates, hamburgers and ashcan retain their existing world positions because this action changes only the agent heading."
+      }
+    },
+    {
+      "current_index": 1,
+      "next_index": 2,
+      "action": "<|forward|>",
+      "reasoning": {
+        "scene": "The full 6 by 6 grid places the agent at row 2, column 2, facing left on the map. Visible objects include an ashcan at row 3, column 4, a hamburger at row 3, column 1, a hamburger at row 3, column 3, a plate at row 3, column 3 and a plate at row 3, column 1. The brown countertop is visible from row 3, column 1 to row 4, column 3.",
+        "progress": "The recorded deposit count is 0 out of the required total of 2 hamburgers. The agent is currently empty-handed, and all plates remain on the countertop rather than being transported with the food. 2 hamburgers still need to go into the ashcan.",
+        "next_step": "Move forward by one grid cell while keeping the current heading, advancing along the route toward a visible hamburger on the countertop. The cell directly ahead is traversable in this demonstration, and this movement does not itself pick up or deposit a hamburger.",
+        "prediction": "The agent marker will move from row 2, column 2 to row 2, column 1 while keeping its heading. The surrounding objects remain in their world cells, and any hamburger already being carried moves with the agent rather than remaining on a plate."
+      }
+    },
+    {
+      "current_index": 2,
+      "next_index": 3,
+      "action": "<|turn_left|>",
+      "reasoning": {
+        "scene": "The full 6 by 6 grid places the agent at row 2, column 1, facing left on the map. Visible objects include an ashcan at row 3, column 4, a hamburger at row 3, column 1, a hamburger at row 3, column 3, a plate at row 3, column 3 and a plate at row 3, column 1. The brown countertop is visible from row 3, column 1 to row 4, column 3.",
+        "progress": "The recorded deposit count is 0 out of the required total of 2 hamburgers. The agent is currently empty-handed, and all plates remain on the countertop rather than being transported with the food. 2 hamburgers still need to go into the ashcan.",
+        "next_step": "Turn left by one quarter-turn while staying in the same grid cell. This changes the heading for the next part of the route toward a visible hamburger on the countertop, without picking up or depositing an object.",
+        "prediction": "The agent marker will remain at row 2, column 1, but it will face down after the turn. The countertop, plates, hamburgers and ashcan retain their existing world positions because this action changes only the agent heading."
+      }
+    },
+    {
+      "current_index": 3,
+      "next_index": 4,
+      "action": "<|pickup_2|>",
+      "reasoning": {
+        "scene": "The full 6 by 6 grid places the agent at row 2, column 1, facing down on the map. Visible objects include an ashcan at row 3, column 4, a hamburger at row 3, column 1, a hamburger at row 3, column 3, a plate at row 3, column 3 and a plate at row 3, column 1. The brown countertop is visible from row 3, column 1 to row 4, column 3.",
+        "progress": "The recorded deposit count is 0 out of the required total of 2 hamburgers. The agent is currently empty-handed, and all plates remain on the countertop rather than being transported with the food. 2 hamburgers still need to go into the ashcan.",
+        "next_step": "Pick up the hamburger resting on the plate directly in front of the agent, using its occupied object layer. Take the food rather than the plate, so the plate remains on the countertop and the hamburger can be carried to the ashcan.",
+        "prediction": "The selected hamburger will leave its plate and become the object carried by the agent, while the plate stays on the countertop. The agent remains in the same cell and keeps the same heading, so the surrounding layout should not shift or rotate."
+      }
+    },
+    {
+      "current_index": 4,
+      "next_index": 5,
+      "action": "<|turn_left|>",
+      "reasoning": {
+        "scene": "The full 6 by 6 grid places the agent at row 2, column 1, facing down on the map. Visible objects include an ashcan at row 3, column 4, a hamburger at row 3, column 3, a plate at row 3, column 3 and a plate at row 3, column 1. The brown countertop is visible from row 3, column 1 to row 4, column 3.",
+        "progress": "The recorded deposit count is 0 out of the required total of 2 hamburgers. The agent is now carrying one hamburger, while all plates remain on the countertop. 2 hamburgers still need to go into the ashcan.",
+        "next_step": "Turn left by one quarter-turn while staying in the same grid cell. This changes the heading for the next part of the route toward the visible ashcan, without picking up or depositing an object.",
+        "prediction": "The agent marker will remain at row 2, column 1, but it will face right after the turn. The countertop, plates, hamburgers and ashcan retain their existing world positions because this action changes only the agent heading."
+      }
+    },
+    {
+      "current_index": 5,
+      "next_index": 6,
+      "action": "<|forward|>",
+      "reasoning": {
+        "scene": "The full 6 by 6 grid places the agent at row 2, column 1, facing right on the map. Visible objects include an ashcan at row 3, column 4, a hamburger at row 3, column 3, a plate at row 3, column 3 and a plate at row 3, column 1. The brown countertop is visible from row 3, column 1 to row 4, column 3.",
+        "progress": "The recorded deposit count is 0 out of the required total of 2 hamburgers. The agent is now carrying one hamburger, while all plates remain on the countertop. 2 hamburgers still need to go into the ashcan.",
+        "next_step": "Move forward by one grid cell while keeping the current heading, advancing along the route toward the visible ashcan. The cell directly ahead is traversable in this demonstration, and this movement does not itself pick up or deposit a hamburger.",
+        "prediction": "The agent marker will move from row 2, column 1 to row 2, column 2 while keeping its heading. The surrounding objects remain in their world cells, and any hamburger already being carried moves with the agent rather than remaining on a plate."
+      }
+    },
+    {
+      "current_index": 6,
+      "next_index": 7,
+      "action": "<|forward|>",
+      "reasoning": {
+        "scene": "The full 6 by 6 grid places the agent at row 2, column 2, facing right on the map. Visible objects include an ashcan at row 3, column 4, a hamburger at row 3, column 3, a plate at row 3, column 3 and a plate at row 3, column 1. The brown countertop is visible from row 3, column 1 to row 4, column 3.",
+        "progress": "The recorded deposit count is 0 out of the required total of 2 hamburgers. The agent is now carrying one hamburger, while all plates remain on the countertop. 2 hamburgers still need to go into the ashcan.",
+        "next_step": "Move forward by one grid cell while keeping the current heading, advancing along the route toward the visible ashcan. The cell directly ahead is traversable in this demonstration, and this movement does not itself pick up or deposit a hamburger.",
+        "prediction": "The agent marker will move from row 2, column 2 to row 2, column 3 while keeping its heading. The surrounding objects remain in their world cells, and any hamburger already being carried moves with the agent rather than remaining on a plate."
+      }
+    },
+    {
+      "current_index": 7,
+      "next_index": 8,
+      "action": "<|forward|>",
+      "reasoning": {
+        "scene": "The full 6 by 6 grid places the agent at row 2, column 3, facing right on the map. Visible objects include an ashcan at row 3, column 4, a hamburger at row 3, column 3, a plate at row 3, column 3 and a plate at row 3, column 1. The brown countertop is visible from row 3, column 1 to row 4, column 3.",
+        "progress": "The recorded deposit count is 0 out of the required total of 2 hamburgers. The agent is now carrying one hamburger, while all plates remain on the countertop. 2 hamburgers still need to go into the ashcan.",
+        "next_step": "Move forward by one grid cell while keeping the current heading, advancing along the route toward the visible ashcan. The cell directly ahead is traversable in this demonstration, and this movement does not itself pick up or deposit a hamburger.",
+        "prediction": "The agent marker will move from row 2, column 3 to row 2, column 4 while keeping its heading. The surrounding objects remain in their world cells, and any hamburger already being carried moves with the agent rather than remaining on a plate."
+      }
+    },
+    {
+      "current_index": 8,
+      "next_index": 9,
+      "action": "<|turn_right|>",
+      "reasoning": {
+        "scene": "The full 6 by 6 grid places the agent at row 2, column 4, facing right on the map. Visible objects include an ashcan at row 3, column 4, a hamburger at row 3, column 3, a plate at row 3, column 3 and a plate at row 3, column 1. The brown countertop is visible from row 3, column 1 to row 4, column 3.",
+        "progress": "The recorded deposit count is 0 out of the required total of 2 hamburgers. The agent is now carrying one hamburger, while all plates remain on the countertop. 2 hamburgers still need to go into the ashcan.",
+        "next_step": "Turn right by one quarter-turn while staying in the same grid cell. This changes the heading for the next part of the route toward the visible ashcan, without picking up or depositing an object.",
+        "prediction": "The agent marker will remain at row 2, column 4, but it will face down after the turn. The countertop, plates, hamburgers and ashcan retain their existing world positions because this action changes only the agent heading."
+      }
+    },
+    {
+      "current_index": 9,
+      "next_index": 10,
+      "action": "<|drop_in|>",
+      "reasoning": {
+        "scene": "The full 6 by 6 grid places the agent at row 2, column 4, facing down on the map. Visible objects include an ashcan at row 3, column 4, a hamburger at row 3, column 3, a plate at row 3, column 3 and a plate at row 3, column 1. The brown countertop is visible from row 3, column 1 to row 4, column 3.",
+        "progress": "The recorded deposit count is 0 out of the required total of 2 hamburgers. The agent is now carrying one hamburger, while all plates remain on the countertop. 2 hamburgers still need to go into the ashcan.",
+        "next_step": "Place the carried hamburger inside the ashcan directly in front of the agent, rather than dropping it onto a nearby floor cell. This completes one food transfer and leaves the plates on the countertop; any remaining hamburgers still need to be collected.",
+        "prediction": "The agent will become empty-handed, and the deposited hamburger will be contained inside the ashcan rather than lying on the floor. The agent position and heading stay unchanged, so the surrounding scene remains stable apart from the carried-object and container-state change."
+      }
+    },
+    {
+      "current_index": 10,
+      "next_index": 11,
+      "action": "<|turn_right|>",
+      "reasoning": {
+        "scene": "The full 6 by 6 grid places the agent at row 2, column 4, facing down on the map. Visible objects include an ashcan at row 3, column 4, a hamburger at row 3, column 3, a plate at row 3, column 3 and a plate at row 3, column 1. The brown countertop is visible from row 3, column 1 to row 4, column 3. The ashcan contains 1 deposited hamburger.",
+        "progress": "The recorded deposit count is 1 out of the required total of 2 hamburgers. The agent is currently empty-handed, and all plates remain on the countertop rather than being transported with the food. One hamburger still needs to go into the ashcan.",
+        "next_step": "Turn right by one quarter-turn while staying in the same grid cell. This changes the heading for the next part of the route toward a visible hamburger on the countertop, without picking up or depositing an object.",
+        "prediction": "The agent marker will remain at row 2, column 4, but it will face left after the turn. The countertop, plates, hamburgers and ashcan retain their existing world positions because this action changes only the agent heading."
+      }
+    },
+    {
+      "current_index": 11,
+      "next_index": 12,
+      "action": "<|forward|>",
+      "reasoning": {
+        "scene": "The full 6 by 6 grid places the agent at row 2, column 4, facing left on the map. Visible objects include an ashcan at row 3, column 4, a hamburger at row 3, column 3, a plate at row 3, column 3 and a plate at row 3, column 1. The brown countertop is visible from row 3, column 1 to row 4, column 3. The ashcan contains 1 deposited hamburger.",
+        "progress": "The recorded deposit count is 1 out of the required total of 2 hamburgers. The agent is currently empty-handed, and all plates remain on the countertop rather than being transported with the food. One hamburger still needs to go into the ashcan.",
+        "next_step": "Move forward by one grid cell while keeping the current heading, advancing along the route toward a visible hamburger on the countertop. The cell directly ahead is traversable in this demonstration, and this movement does not itself pick up or deposit a hamburger.",
+        "prediction": "The agent marker will move from row 2, column 4 to row 2, column 3 while keeping its heading. The surrounding objects remain in their world cells, and any hamburger already being carried moves with the agent rather than remaining on a plate."
+      }
+    },
+    {
+      "current_index": 12,
+      "next_index": 13,
+      "action": "<|turn_left|>",
+      "reasoning": {
+        "scene": "The full 6 by 6 grid places the agent at row 2, column 3, facing left on the map. Visible objects include an ashcan at row 3, column 4, a hamburger at row 3, column 3, a plate at row 3, column 3 and a plate at row 3, column 1. The brown countertop is visible from row 3, column 1 to row 4, column 3. The ashcan contains 1 deposited hamburger.",
+        "progress": "The recorded deposit count is 1 out of the required total of 2 hamburgers. The agent is currently empty-handed, and all plates remain on the countertop rather than being transported with the food. One hamburger still needs to go into the ashcan.",
+        "next_step": "Turn left by one quarter-turn while staying in the same grid cell. This changes the heading for the next part of the route toward a visible hamburger on the countertop, without picking up or depositing an object.",
+        "prediction": "The agent marker will remain at row 2, column 3, but it will face down after the turn. The countertop, plates, hamburgers and ashcan retain their existing world positions because this action changes only the agent heading."
+      }
+    },
+    {
+      "current_index": 13,
+      "next_index": 14,
+      "action": "<|pickup_2|>",
+      "reasoning": {
+        "scene": "The full 6 by 6 grid places the agent at row 2, column 3, facing down on the map. Visible objects include an ashcan at row 3, column 4, a hamburger at row 3, column 3, a plate at row 3, column 3 and a plate at row 3, column 1. The brown countertop is visible from row 3, column 1 to row 4, column 3. The ashcan contains 1 deposited hamburger.",
+        "progress": "The recorded deposit count is 1 out of the required total of 2 hamburgers. The agent is currently empty-handed, and all plates remain on the countertop rather than being transported with the food. One hamburger still needs to go into the ashcan.",
+        "next_step": "Pick up the hamburger resting on the plate directly in front of the agent, using its occupied object layer. Take the food rather than the plate, so the plate remains on the countertop and the hamburger can be carried to the ashcan.",
+        "prediction": "The selected hamburger will leave its plate and become the object carried by the agent, while the plate stays on the countertop. The agent remains in the same cell and keeps the same heading, so the surrounding layout should not shift or rotate."
+      }
+    },
+    {
+      "current_index": 14,
+      "next_index": 15,
+      "action": "<|turn_left|>",
+      "reasoning": {
+        "scene": "The full 6 by 6 grid places the agent at row 2, column 3, facing down on the map. Visible objects include an ashcan at row 3, column 4, a plate at row 3, column 3 and a plate at row 3, column 1. The brown countertop is visible from row 3, column 1 to row 4, column 3. The ashcan contains 1 deposited hamburger.",
+        "progress": "The recorded deposit count is 1 out of the required total of 2 hamburgers. The agent is now carrying one hamburger, while all plates remain on the countertop. One hamburger still needs to go into the ashcan.",
+        "next_step": "Turn left by one quarter-turn while staying in the same grid cell. This changes the heading for the next part of the route toward the visible ashcan, without picking up or depositing an object.",
+        "prediction": "The agent marker will remain at row 2, column 3, but it will face right after the turn. The countertop, plates, hamburgers and ashcan retain their existing world positions because this action changes only the agent heading."
+      }
+    },
+    {
+      "current_index": 15,
+      "next_index": 16,
+      "action": "<|forward|>",
+      "reasoning": {
+        "scene": "The full 6 by 6 grid places the agent at row 2, column 3, facing right on the map. Visible objects include an ashcan at row 3, column 4, a plate at row 3, column 3 and a plate at row 3, column 1. The brown countertop is visible from row 3, column 1 to row 4, column 3. The ashcan contains 1 deposited hamburger.",
+        "progress": "The recorded deposit count is 1 out of the required total of 2 hamburgers. The agent is now carrying one hamburger, while all plates remain on the countertop. One hamburger still needs to go into the ashcan.",
+        "next_step": "Move forward by one grid cell while keeping the current heading, advancing along the route toward the visible ashcan. The cell directly ahead is traversable in this demonstration, and this movement does not itself pick up or deposit a hamburger.",
+        "prediction": "The agent marker will move from row 2, column 3 to row 2, column 4 while keeping its heading. The surrounding objects remain in their world cells, and any hamburger already being carried moves with the agent rather than remaining on a plate."
+      }
+    },
+    {
+      "current_index": 16,
+      "next_index": 17,
+      "action": "<|turn_right|>",
+      "reasoning": {
+        "scene": "The full 6 by 6 grid places the agent at row 2, column 4, facing right on the map. Visible objects include an ashcan at row 3, column 4, a plate at row 3, column 3 and a plate at row 3, column 1. The brown countertop is visible from row 3, column 1 to row 4, column 3. The ashcan contains 1 deposited hamburger.",
+        "progress": "The recorded deposit count is 1 out of the required total of 2 hamburgers. The agent is now carrying one hamburger, while all plates remain on the countertop. One hamburger still needs to go into the ashcan.",
+        "next_step": "Turn right by one quarter-turn while staying in the same grid cell. This changes the heading for the next part of the route toward the visible ashcan, without picking up or depositing an object.",
+        "prediction": "The agent marker will remain at row 2, column 4, but it will face down after the turn. The countertop, plates, hamburgers and ashcan retain their existing world positions because this action changes only the agent heading."
+      }
+    },
+    {
+      "current_index": 17,
+      "next_index": 18,
+      "action": "<|drop_in|>",
+      "reasoning": {
+        "scene": "The full 6 by 6 grid places the agent at row 2, column 4, facing down on the map. Visible objects include an ashcan at row 3, column 4, a plate at row 3, column 3 and a plate at row 3, column 1. The brown countertop is visible from row 3, column 1 to row 4, column 3. The ashcan contains 1 deposited hamburger.",
+        "progress": "The recorded deposit count is 1 out of the required total of 2 hamburgers. The agent is now carrying one hamburger, while all plates remain on the countertop. One hamburger still needs to go into the ashcan.",
+        "next_step": "Place the carried hamburger inside the ashcan directly in front of the agent, rather than dropping it onto a nearby floor cell. This completes one food transfer and leaves the plates on the countertop; any remaining hamburgers still need to be collected.",
+        "prediction": "The agent will become empty-handed, and the deposited hamburger will be contained inside the ashcan rather than lying on the floor. The agent position and heading stay unchanged, so the surrounding scene remains stable apart from the carried-object and container-state change."
+      }
+    },
+    {
+      "current_index": 18,
+      "next_index": 19,
+      "action": "<|goal_reached|>",
+      "reasoning": {
+        "scene": "The full 6 by 6 grid places the agent at row 2, column 4, facing down on the map. Visible objects include an ashcan at row 3, column 4, a plate at row 3, column 3 and a plate at row 3, column 1. The brown countertop is visible from row 3, column 1 to row 4, column 3. The ashcan contains 2 deposited hamburgers.",
+        "progress": "The recorded deposit count is 2 out of the required total of 2 hamburgers. The agent is currently empty-handed, and all plates remain on the countertop rather than being transported with the food. All hamburgers are inside the ashcan.",
+        "next_step": "Finish the task now that every requested hamburger has been deposited inside the ashcan and the agent is empty-handed. No plate has been transported, and no additional movement or object interaction is needed to satisfy the task goal.",
+        "prediction": "The completed scene should remain unchanged because the finish decision performs no further physical action in the environment. The agent remains in its current cell with the same heading, all hamburgers remain inside the ashcan, and the plates remain on the countertop."
+      }
+    }
+  ]
+}

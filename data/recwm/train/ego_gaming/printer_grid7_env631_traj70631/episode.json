@@ -1,0 +1,143 @@
+{
+  "id": "printer_grid7_env631_traj70631",
+  "scenario": "ego_gaming",
+  "source": "minibehavior_printer",
+  "instruction": "Pick up the printer from the floor, place it on the table, and switch it on.",
+  "frames": [
+    "frames/0000.png",
+    "frames/0001.png",
+    "frames/0002.png",
+    "frames/0003.png",
+    "frames/0004.png",
+    "frames/0005.png",
+    "frames/0006.png",
+    "frames/0007.png",
+    "frames/0008.png",
+    "frames/0009.png",
+    "frames/0010.png",
+    "frames/0011.png"
+  ],
+  "transitions": [
+    {
+      "current_index": 0,
+      "next_index": 1,
+      "action": "<|turn_left|>",
+      "reasoning": {
+        "scene": "The red triangle is at row 2, column 1 facing south. The directional highlight spans rows 2 through 6 and columns 0 through 4. The brown table includes the cell at row 2, column 3.",
+        "progress": "The printer is still on the floor. It must be picked up, placed on the table, and switched on.",
+        "next_step": "Turn left in place from south to east to line up the next decision.",
+        "prediction": "The triangle will stay at row 2, column 1 and face east. The directional highlight spans rows 0 through 5 and columns 1 through 6."
+      }
+    },
+    {
+      "current_index": 1,
+      "next_index": 2,
+      "action": "<|forward|>",
+      "reasoning": {
+        "scene": "The red triangle is at row 2, column 1 facing east. The directional highlight spans rows 0 through 5 and columns 1 through 6. The white printer icon is on the floor at row 1, column 3. The brown table includes the cell at row 2, column 3.",
+        "progress": "The printer is still on the floor. It must be picked up, placed on the table, and switched on.",
+        "next_step": "Move one cell forward to row 2, column 2 on the way to the floor printer.",
+        "prediction": "The triangle will move to row 2, column 2 and still face east. The directional highlight spans rows 0 through 5 and columns 2 through 6."
+      }
+    },
+    {
+      "current_index": 2,
+      "next_index": 3,
+      "action": "<|turn_left|>",
+      "reasoning": {
+        "scene": "The red triangle is at row 2, column 2 facing east. The directional highlight spans rows 0 through 5 and columns 2 through 6. The white printer icon is on the floor at row 1, column 3. The brown table includes the cell at row 2, column 3.",
+        "progress": "The printer is still on the floor. It must be picked up, placed on the table, and switched on.",
+        "next_step": "Turn left in place from east to north to line up the next decision.",
+        "prediction": "The triangle will stay at row 2, column 2 and face north. The directional highlight spans rows 0 through 2 and columns 0 through 5."
+      }
+    },
+    {
+      "current_index": 3,
+      "next_index": 4,
+      "action": "<|forward|>",
+      "reasoning": {
+        "scene": "The red triangle is at row 2, column 2 facing north. The directional highlight spans rows 0 through 2 and columns 0 through 5. The white printer icon is on the floor at row 1, column 3. The brown table includes the cell at row 2, column 3.",
+        "progress": "The printer is still on the floor. It must be picked up, placed on the table, and switched on.",
+        "next_step": "Move one cell forward to row 1, column 2 on the way to the floor printer.",
+        "prediction": "The triangle will move to row 1, column 2 and still face north. The directional highlight spans rows 0 through 1 and columns 0 through 5."
+      }
+    },
+    {
+      "current_index": 4,
+      "next_index": 5,
+      "action": "<|turn_right|>",
+      "reasoning": {
+        "scene": "The red triangle is at row 1, column 2 facing north. The directional highlight spans rows 0 through 1 and columns 0 through 5. The white printer icon is on the floor at row 1, column 3.",
+        "progress": "The printer is still on the floor. It must be picked up, placed on the table, and switched on. The table was previously visible at row 2, column 3.",
+        "next_step": "Turn right in place from north to east to line up the next decision.",
+        "prediction": "The triangle will stay at row 1, column 2 and face east. The directional highlight spans rows 0 through 4 and columns 2 through 6."
+      }
+    },
+    {
+      "current_index": 5,
+      "next_index": 6,
+      "action": "<|pickup_0|>",
+      "reasoning": {
+        "scene": "The red triangle is at row 1, column 2 facing east. The directional highlight spans rows 0 through 4 and columns 2 through 6. The white printer icon is on the floor at row 1, column 3. The brown table includes the cell at row 2, column 3.",
+        "progress": "The printer is still on the floor. It must be picked up, placed on the table, and switched on.",
+        "next_step": "Pick up the floor-level printer in the cell directly in front of me.",
+        "prediction": "The white icon will leave the floor as I pick up the printer. My position and heading will stay the same. The highlighted area will stay in the same cells."
+      }
+    },
+    {
+      "current_index": 6,
+      "next_index": 7,
+      "action": "<|forward|>",
+      "reasoning": {
+        "scene": "The red triangle is at row 1, column 2 facing east. The directional highlight spans rows 0 through 4 and columns 2 through 6. The printer is being carried. The brown table includes the cell at row 2, column 3.",
+        "progress": "I am carrying the printer. I still need to place it on the table and switch it on.",
+        "next_step": "Move one cell forward to row 1, column 3 on the way to the table.",
+        "prediction": "The triangle will move to row 1, column 3 and still face east. The directional highlight spans rows 0 through 4 and columns 3 through 6."
+      }
+    },
+    {
+      "current_index": 7,
+      "next_index": 8,
+      "action": "<|turn_right|>",
+      "reasoning": {
+        "scene": "The red triangle is at row 1, column 3 facing east. The directional highlight spans rows 0 through 4 and columns 3 through 6. The printer is being carried. The brown table includes the cell at row 2, column 3.",
+        "progress": "I am carrying the printer. I still need to place it on the table and switch it on.",
+        "next_step": "Turn right in place from east to south to line up the next decision.",
+        "prediction": "The triangle will stay at row 1, column 3 and face south. The directional highlight spans rows 1 through 6 and columns 0 through 6."
+      }
+    },
+    {
+      "current_index": 8,
+      "next_index": 9,
+      "action": "<|drop_2|>",
+      "reasoning": {
+        "scene": "The red triangle is at row 1, column 3 facing south. The directional highlight spans rows 1 through 6 and columns 0 through 6. The printer is being carried. The brown table includes the cell at row 2, column 3.",
+        "progress": "I am carrying the printer. I still need to place it on the table and switch it on.",
+        "next_step": "Place the carried printer on the tabletop in front of me at row 2, column 3.",
+        "prediction": "The white icon will appear on the table. My cell and heading will stay the same. The highlighted area will stay in the same cells."
+      }
+    },
+    {
+      "current_index": 9,
+      "next_index": 10,
+      "action": "<|toggle|>",
+      "reasoning": {
+        "scene": "The red triangle is at row 1, column 3 facing south. The directional highlight spans rows 1 through 6 and columns 0 through 6. The printer is on the brown table at row 2, column 3. The brown table includes the cell at row 2, column 3.",
+        "progress": "I have placed the printer on the tabletop. It still needs to be switched on.",
+        "next_step": "Switch on the printer on the table directly in front of me.",
+        "prediction": "The power state will change. The icon and the agent will look the same in the next observation. The highlighted area will stay in the same cells."
+      }
+    },
+    {
+      "current_index": 10,
+      "next_index": 11,
+      "action": "<|goal_reached|>",
+      "reasoning": {
+        "scene": "The red triangle is at row 1, column 3 facing south. The directional highlight spans rows 1 through 6 and columns 0 through 6. The printer is on the brown table at row 2, column 3. The brown table includes the cell at row 2, column 3.",
+        "progress": "The printer is on the table and has already been switched on.",
+        "next_step": "Declare completion now that the printer is on the table and powered on.",
+        "prediction": "The final observation will stay the same. The highlighted area will stay in the same cells."
+      }
+    }
+  ]
+}

@@ -1,0 +1,10 @@
+{
+  "task": "frozenlake",
+  "episode": "fl_level6_env37_traj674",
+  "start_frame": 0,
+  "geometry": {
+    "grid_size": 6,
+    "env_desc": "SFFFFHFFFFFFFFFFFFHFFFHHFFHFFFHHFFFG",
+    "coordinate_order": "row,col"
+  }
+}

@@ -1,0 +1,33 @@
+{
+  "task": "maze",
+  "episode": "maze_grid4_traj422",
+  "start_frame": 0,
+  "geometry": {
+    "grid_num": 4,
+    "maze_info": "FFTFTFFTFTTTFFFFTTTFTFTFTFTFTTFF",
+    "start_pos": [
+      2,
+      3
+    ],
+    "candidate_locs": [
+      [
+        0,
+        3
+      ],
+      [
+        3,
+        0
+      ],
+      [
+        2,
+        1
+      ],
+      [
+        3,
+        3
+      ]
+    ],
+    "goal_letter": "B",
+    "coordinate_order": "row,col"
+  }
+}

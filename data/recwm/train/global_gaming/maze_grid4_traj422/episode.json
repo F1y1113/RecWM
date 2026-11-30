@@ -1,0 +1,71 @@
+{
+  "id": "maze_grid4_traj422",
+  "scenario": "global_gaming",
+  "source": "maze",
+  "instruction": "Navigate to destination B. Do not bump into walls.",
+  "frames": [
+    "frames/000.jpg",
+    "frames/001.jpg",
+    "frames/002.jpg",
+    "frames/003.jpg",
+    "frames/004.jpg",
+    "frames/005.jpg"
+  ],
+  "transitions": [
+    {
+      "current_index": 0,
+      "next_index": 1,
+      "action": "<|go_left|>",
+      "reasoning": {
+        "scene": "The red dot marks the start at [2, 3]. I am still on that cell. In this 4 by 4 maze, destination B is at [3, 0]. Open passages here lead up, down, left.",
+        "progress": "I am at the start. The shortest open route to destination B from here takes 4 moves.",
+        "next_step": "Move left from [2, 3] to [2, 2]. This shortens the remaining route to destination B by one move.",
+        "prediction": "The red trail will extend to [2, 2], with the red cross at its endpoint. The starting dot, walls and destination letters stay fixed."
+      }
+    },
+    {
+      "current_index": 1,
+      "next_index": 2,
+      "action": "<|go_down|>",
+      "reasoning": {
+        "scene": "The red dot marks the start at [2, 3]. The red cross at the end of the trail marks my position at [2, 2]. In this 4 by 4 maze, destination B is at [3, 0]. Open passages here lead down, right.",
+        "progress": "The last decision left me at [2, 2]. The shortest open route to destination B from here takes 3 moves.",
+        "next_step": "Move down from [2, 2] to [3, 2]. This shortens the remaining route to destination B by one move.",
+        "prediction": "The red trail will extend to [3, 2], with the red cross at its endpoint. The starting dot, walls and destination letters stay fixed."
+      }
+    },
+    {
+      "current_index": 2,
+      "next_index": 3,
+      "action": "<|go_left|>",
+      "reasoning": {
+        "scene": "The red dot marks the start at [2, 3]. The red cross at the end of the trail marks my position at [3, 2]. In this 4 by 4 maze, destination B is at [3, 0]. Open passages here lead up, left.",
+        "progress": "The last decision left me at [3, 2]. The shortest open route to destination B from here takes 2 moves.",
+        "next_step": "Move left from [3, 2] to [3, 1]. This shortens the remaining route to destination B by one move.",
+        "prediction": "The red trail will extend to [3, 1], with the red cross at its endpoint. The starting dot, walls and destination letters stay fixed."
+      }
+    },
+    {
+      "current_index": 3,
+      "next_index": 4,
+      "action": "<|go_left|>",
+      "reasoning": {
+        "scene": "The red dot marks the start at [2, 3]. The red cross at the end of the trail marks my position at [3, 1]. In this 4 by 4 maze, destination B is at [3, 0]. Open passages here lead up, left, right.",
+        "progress": "The last decision left me at [3, 1]. The shortest open route to destination B from here takes 1 move.",
+        "next_step": "Move left from [3, 1] to [3, 0]. This reaches destination B.",
+        "prediction": "The red trail will extend to [3, 0], with the red cross at its endpoint. The starting dot, walls and destination letters stay fixed."
+      }
+    },
+    {
+      "current_index": 4,
+      "next_index": 5,
+      "action": "<|goal_reached|>",
+      "reasoning": {
+        "scene": "The red dot marks the start at [2, 3]. The red cross at the end of the trail marks my position at [3, 0]. In this 4 by 4 maze, destination B is at [3, 0]. Open passages here lead right.",
+        "progress": "I have reached destination B at [3, 0].",
+        "next_step": "Declare that the goal has been reached.",
+        "prediction": "The episode ends with me on [3, 0]. The final observation stays the same."
+      }
+    }
+  ]
+}

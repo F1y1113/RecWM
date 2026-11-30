@@ -1,0 +1,12 @@
+{
+  "image_guidance": {"text": 2.5, "image": 1.0},
+  "decoding": {
+    "steps": 128,
+    "warmup_ratio": 0.25,
+    "tau_c": 0.4,
+    "tau_a": 0.5,
+    "tau_o": 0.3,
+    "action_check": true,
+    "imagine_check": true
+  }
+}

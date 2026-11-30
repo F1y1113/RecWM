@@ -1,0 +1,119 @@
+{
+  "id": "jackal_2019-09-12-18-43-38_34_r00_3_0_0",
+  "scenario": "navigation",
+  "source": "ReCon",
+  "instruction": "Turn left and walk straight along the hedge, then stop near the end of the path.",
+  "frames": [
+    "frames/0000.jpg",
+    "frames/0001.jpg",
+    "frames/0002.jpg",
+    "frames/0003.jpg",
+    "frames/0004.jpg",
+    "frames/0005.jpg",
+    "frames/0006.jpg",
+    "frames/0007.jpg",
+    "frames/0008.jpg",
+    "frames/0009.jpg"
+  ],
+  "transitions": [
+    {
+      "current_index": 0,
+      "next_index": 1,
+      "action": "Move forward 0.283 meters; shift left 0.047 meters; turn left 0.237 radians.",
+      "reasoning": {
+        "scene": "The view shows a grassy area with a long hedge and building on the left, a utility pole ahead, and a tree on the right.",
+        "progress": "This is the starting view; no prior movement is observed.",
+        "next_step": "Move forward 0.283 meters; shift left 0.047 meters; turn left 0.237 radians. This movement follows the instruction to stop near the end of the path.",
+        "prediction": "The house and tree shift toward the right edge, while more of the grassy area appears on the left."
+      }
+    },
+    {
+      "current_index": 1,
+      "next_index": 2,
+      "action": "Move forward 0.239 meters; shift left 0.022 meters; turn left 0.187 radians.",
+      "reasoning": {
+        "scene": "The view shows a grassy area with a long hedge and building on the left, a utility pole ahead, and a tree on the right.",
+        "progress": "The view has shifted slightly, bringing the hedge on the left closer. The agent is positioned near the start of the hedge line.",
+        "next_step": "Move forward 0.239 meters; shift left 0.022 meters; turn left 0.187 radians. This movement follows the instruction to stop near the end of the path.",
+        "prediction": "The house and tree shift toward the right edge of the frame, while more of the grassy area appears on the left."
+      }
+    },
+    {
+      "current_index": 2,
+      "next_index": 3,
+      "action": "Move forward 0.260 meters; shift left 0.022 meters; turn left 0.201 radians.",
+      "reasoning": {
+        "scene": "The view shows a grassy area with a long hedge and building on the left, a utility pole ahead, and a tree on the right.",
+        "progress": "The view has shifted slightly, with the hedge and building appearing closer on the left, indicating minor forward movement along the path.",
+        "next_step": "Move forward 0.260 meters; shift left 0.022 meters; turn left 0.201 radians. This movement follows the instruction to stop near the end of the path.",
+        "prediction": "The long building and hedge shift toward the right edge, while the tree and distant house move further right, revealing more of the grassy foreground."
+      }
+    },
+    {
+      "current_index": 3,
+      "next_index": 4,
+      "action": "Move forward 0.274 meters; shift left 0.030 meters; turn left 0.235 radians.",
+      "reasoning": {
+        "scene": "The view shows a grassy area with a long hedge and building on the left, a utility pole ahead, and a tree on the right.",
+        "progress": "The view has shifted slightly, bringing the hedge on the left closer. The agent is positioned on the grass near the start of the hedge.",
+        "next_step": "Move forward 0.274 meters; shift left 0.030 meters; turn left 0.235 radians. This movement follows the instruction to stop near the end of the path.",
+        "prediction": "The long building and hedge shift toward the right edge of the frame, while the grassy foreground moves slightly upward."
+      }
+    },
+    {
+      "current_index": 4,
+      "next_index": 5,
+      "action": "Move forward 0.299 meters; shift left 0.023 meters; turn left 0.204 radians.",
+      "reasoning": {
+        "scene": "A grassy path runs alongside a long building with a dark hedge on the left. A utility pole and distant white structures are visible ahead under a bright sky.",
+        "progress": "The view has shifted slightly closer to the hedge and building on the left compared to the previous frame, maintaining alignment with the path.",
+        "next_step": "Move forward 0.299 meters; shift left 0.023 meters; turn left 0.204 radians. This movement follows the instruction to stop near the end of the path.",
+        "prediction": "The building and hedge shift toward the right edge, while more of the grassy area appears on the left."
+      }
+    },
+    {
+      "current_index": 5,
+      "next_index": 6,
+      "action": "Move forward 0.320 meters; shift left 0.017 meters; turn left 0.168 radians.",
+      "reasoning": {
+        "scene": "The view shows a grassy area with a long hedge and building on the left, a utility pole ahead, and a white building in the distance.",
+        "progress": "The view has shifted slightly, keeping the hedge on the left. The agent is positioned near the start of the path alongside the hedge.",
+        "next_step": "Move forward 0.320 meters; shift left 0.017 meters; turn left 0.168 radians. This movement follows the instruction to stop near the end of the path.",
+        "prediction": "The building and hedge shift toward the right edge of the frame, while the grassy area on the left becomes more prominent."
+      }
+    },
+    {
+      "current_index": 6,
+      "next_index": 7,
+      "action": "Move forward 0.264 meters; shift right 0.032 meters; turn right 0.043 radians.",
+      "reasoning": {
+        "scene": "A long, dark hedge runs along the left side of a grassy path. A building with a curved roof is visible behind the hedge. A utility pole stands on the right.",
+        "progress": "The view has shifted slightly along the hedge compared to the previous frame. The agent is positioned on the grass, facing parallel to the hedge line.",
+        "next_step": "Move forward 0.264 meters; shift right 0.032 meters; turn right 0.043 radians. This movement follows the instruction to stop near the end of the path.",
+        "prediction": "The building and hedge shift slightly upward and left on the screen, while the grassy foreground darkens and obscures more of the lower view."
+      }
+    },
+    {
+      "current_index": 7,
+      "next_index": 8,
+      "action": "Move forward 0.265 meters; shift right 0.044 meters; turn right 0.170 radians.",
+      "reasoning": {
+        "scene": "A dense dark hedge dominates the left foreground, running alongside a building with a curved roof. A grassy area and utility pole are visible to the right.",
+        "progress": "The agent has moved alongside the hedge, which now fills the left side of the view. The building remains visible above the vegetation.",
+        "next_step": "Move forward 0.265 meters; shift right 0.044 meters; turn right 0.170 radians. This movement follows the instruction to stop near the end of the path.",
+        "prediction": "The overhead structure and dense hedge shift toward the left edge, while a white building becomes visible on the right."
+      }
+    },
+    {
+      "current_index": 8,
+      "next_index": 9,
+      "action": "<|goal_reached|>",
+      "reasoning": {
+        "scene": "The overhead structure and dense hedge shift toward the left edge, while a white building becomes visible on the right.",
+        "progress": "I have followed this route segment for 2.218 meters and reached its endpoint.",
+        "next_step": "End the route here without another movement.",
+        "prediction": "The camera stays in the same pose, so the scene remains unchanged."
+      }
+    }
+  ]
+}

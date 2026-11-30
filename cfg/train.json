@@ -1,0 +1,64 @@
+{
+  "seed": 42,
+  "learning_rate": 2e-06,
+  "weight_decay": 0.1,
+  "betas": [
+    0.9,
+    0.95
+  ],
+  "epochs": 1,
+  "stage1_mix": {
+    "forward": 1,
+    "reverse": 1
+  },
+  "save_every_updates": 1000,
+  "beta_min": 0.3,
+  "max_length": 8192,
+  "history": {
+    "recent": 4,
+    "include_initial": true
+  },
+  "reasoning_slots": {
+    "scene": 144,
+    "progress": 128,
+    "next_step": 128,
+    "prediction": 144
+  },
+  "navigation_action_slots": 56,
+  "navigation_step_ranges_m": {
+    "ReCon": [
+      0.192,
+      0.314
+    ],
+    "GoStanford": [
+      0.067,
+      0.168
+    ],
+    "SCAND": [
+      0.194,
+      0.497
+    ],
+    "HuRoN": [
+      0.056,
+      0.455
+    ]
+  },
+  "geometry": {
+    "maze": [
+      576,
+      448
+    ],
+    "frozenlake": [
+      512,
+      512
+    ],
+    "minibehavior": [
+      512,
+      512
+    ],
+    "navigation": [
+      448,
+      576
+    ]
+  }
+}

@@ -1,0 +1,1 @@
+The model configuration and backbone are from [Lumina-DiMOO, revision `81344e6`](https://github.com/Alpha-VLLM/Lumina-DiMOO/tree/81344e60545ae8d70f11039d3450717d974f831b/model). See the [Apache 2.0 license](LICENSE).

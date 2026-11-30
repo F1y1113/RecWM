@@ -1,0 +1,2622 @@
+{
+  "task": "hamburger_global",
+  "episode": "hamburger_grid6_traj0298",
+  "start_frame": 0,
+  "reset": {
+    "seed": 271116448,
+    "room_size": 6,
+    "num_objs": {
+      "countertop": 1,
+      "ashcan": 1,
+      "plate": 2,
+      "hamburger": 2
+    }
+  },
+  "replay": {
+    "room_size": 6,
+    "coordinate_order": "row,col",
+    "direction_order": [
+      "east",
+      "south",
+      "west",
+      "north"
+    ],
+    "initial_state": {
+      "agent_rc": [
+        2,
+        2
+      ],
+      "direction": 3,
+      "carrying": [],
+      "objects": {
+        "ashcan_0": {
+          "type": "ashcan",
+          "position": [
+            3,
+            4
+          ]
+        },
+        "countertop_0": {
+          "type": "countertop",
+          "position": [
+            3,
+            1
+          ]
+        },
+        "hamburger_0": {
+          "type": "hamburger",
+          "in_ashcan": false,
+          "position": [
+            3,
+            1
+          ]
+        },
+        "hamburger_1": {
+          "type": "hamburger",
+          "in_ashcan": false,
+          "position": [
+            3,
+            3
+          ]
+        },
+        "plate_0": {
+          "type": "plate",
+          "relations": {
+            "countertop_0": {
+              "onTop": true
+            }
+          },
+          "position": [
+            3,
+            3
+          ]
+        },
+        "plate_1": {
+          "type": "plate",
+          "relations": {
+            "countertop_0": {
+              "onTop": true
+            }
+          },
+          "position": [
+            3,
+            1
+          ]
+        }
+      },
+      "goal_success": false
+    },
+    "transitions": [
+      {
+        "action": {
+          "name": "left"
+        },
+        "before": {
+          "agent_rc": [
+            2,
+            2
+          ],
+          "direction": 3,
+          "carrying": [],
+          "objects": {
+            "ashcan_0": {
+              "type": "ashcan",
+              "position": [
+                3,
+                4
+              ]
+            },
+            "countertop_0": {
+              "type": "countertop",
+              "position": [
+                3,
+                1
+              ]
+            },
+            "hamburger_0": {
+              "type": "hamburger",
+              "in_ashcan": false,
+              "position": [
+                3,
+                1
+              ]
+            },
+            "hamburger_1": {
+              "type": "hamburger",
+              "in_ashcan": false,
+              "position": [
+                3,
+                3
+              ]
+            },
+            "plate_0": {
+              "type": "plate",
+              "relations": {
+                "countertop_0": {
+                  "onTop": true
+                }
+              },
+              "position": [
+                3,
+                3
+              ]
+            },
+            "plate_1": {
+              "type": "plate",
+              "relations": {
+                "countertop_0": {
+                  "onTop": true
+                }
+              },
+              "position": [
+                3,
+                1
+              ]
+            }
+          },
+          "goal_success": false
+        },
+        "after": {
+          "agent_rc": [
+            2,
+            2
+          ],
+          "direction": 2,
+          "carrying": [],
+          "objects": {
+            "ashcan_0": {
+              "type": "ashcan",
+              "position": [
+                3,
+                4
+              ]
+            },
+            "countertop_0": {
+              "type": "countertop",
+              "position": [
+                3,
+                1
+              ]
+            },
+            "hamburger_0": {
+              "type": "hamburger",
+              "in_ashcan": false,
+              "position": [
+                3,
+                1
+              ]
+            },
+            "hamburger_1": {
+              "type": "hamburger",
+              "in_ashcan": false,
+              "position": [
+                3,
+                3
+              ]
+            },
+            "plate_0": {
+              "type": "plate",
+              "relations": {
+                "countertop_0": {
+                  "onTop": true
+                }
+              },
+              "position": [
+                3,
+                3
+              ]
+            },
+            "plate_1": {
+              "type": "plate",
+              "relations": {
+                "countertop_0": {
+                  "onTop": true
+                }
+              },
+              "position": [
+                3,
+                1
+              ]
+            }
+          },
+          "goal_success": false
+        }
+      },
+      {
+        "action": {
+          "name": "forward"
+        },
+        "before": {
+          "agent_rc": [
+            2,
+            2
+          ],
+          "direction": 2,
+          "carrying": [],
+          "objects": {
+            "ashcan_0": {
+              "type": "ashcan",
+              "position": [
+                3,
+                4
+              ]
+            },
+            "countertop_0": {
+              "type": "countertop",
+              "position": [
+                3,
+                1
+              ]
+            },
+            "hamburger_0": {
+              "type": "hamburger",
+              "in_ashcan": false,
+              "position": [
+                3,
+                1
+              ]
+            },
+            "hamburger_1": {
+              "type": "hamburger",
+              "in_ashcan": false,
+              "position": [
+                3,
+                3
+              ]
+            },
+            "plate_0": {
+              "type": "plate",
+              "relations": {
+                "countertop_0": {
+                  "onTop": true
+                }
+              },
+              "position": [
+                3,
+                3
+              ]
+            },
+            "plate_1": {
+              "type": "plate",
+              "relations": {
+                "countertop_0": {
+                  "onTop": true
+                }
+              },
+              "position": [
+                3,
+                1
+              ]
+            }
+          },
+          "goal_success": false
+        },
+        "after": {
+          "agent_rc": [
+            2,
+            1
+          ],
+          "direction": 2,
+          "carrying": [],
+          "objects": {
+            "ashcan_0": {
+              "type": "ashcan",
+              "position": [
+                3,
+                4
+              ]
+            },
+            "countertop_0": {
+              "type": "countertop",
+              "position": [
+                3,
+                1
+              ]
+            },
+            "hamburger_0": {
+              "type": "hamburger",
+              "in_ashcan": false,
+              "position": [
+                3,
+                1
+              ]
+            },
+            "hamburger_1": {
+              "type": "hamburger",
+              "in_ashcan": false,
+              "position": [
+                3,
+                3
+              ]
+            },
+            "plate_0": {
+              "type": "plate",
+              "relations": {
+                "countertop_0": {
+                  "onTop": true
+                }
+              },
+              "position": [
+                3,
+                3
+              ]
+            },
+            "plate_1": {
+              "type": "plate",
+              "relations": {
+                "countertop_0": {
+                  "onTop": true
+                }
+              },
+              "position": [
+                3,
+                1
+              ]
+            }
+          },
+          "goal_success": false
+        }
+      },
+      {
+        "action": {
+          "name": "left"
+        },
+        "before": {
+          "agent_rc": [
+            2,
+            1
+          ],
+          "direction": 2,
+          "carrying": [],
+          "objects": {
+            "ashcan_0": {
+              "type": "ashcan",
+              "position": [
+                3,
+                4
+              ]
+            },
+            "countertop_0": {
+              "type": "countertop",
+              "position": [
+                3,
+                1
+              ]
+            },
+            "hamburger_0": {
+              "type": "hamburger",
+              "in_ashcan": false,
+              "position": [
+                3,
+                1
+              ]
+            },
+            "hamburger_1": {
+              "type": "hamburger",
+              "in_ashcan": false,
+              "position": [
+                3,
+                3
+              ]
+            },
+            "plate_0": {
+              "type": "plate",
+              "relations": {
+                "countertop_0": {
+                  "onTop": true
+                }
+              },
+              "position": [
+                3,
+                3
+              ]
+            },
+            "plate_1": {
+              "type": "plate",
+              "relations": {
+                "countertop_0": {
+                  "onTop": true
+                }
+              },
+              "position": [
+                3,
+                1
+              ]
+            }
+          },
+          "goal_success": false
+        },
+        "after": {
+          "agent_rc": [
+            2,
+            1
+          ],
+          "direction": 1,
+          "carrying": [],
+          "objects": {
+            "ashcan_0": {
+              "type": "ashcan",
+              "position": [
+                3,
+                4
+              ]
+            },
+            "countertop_0": {
+              "type": "countertop",
+              "position": [
+                3,
+                1
+              ]
+            },
+            "hamburger_0": {
+              "type": "hamburger",
+              "in_ashcan": false,
+              "position": [
+                3,
+                1
+              ]
+            },
+            "hamburger_1": {
+              "type": "hamburger",
+              "in_ashcan": false,
+              "position": [
+                3,
+                3
+              ]
+            },
+            "plate_0": {
+              "type": "plate",
+              "relations": {
+                "countertop_0": {
+                  "onTop": true
+                }
+              },
+              "position": [
+                3,
+                3
+              ]
+            },
+            "plate_1": {
+              "type": "plate",
+              "relations": {
+                "countertop_0": {
+                  "onTop": true
+                }
+              },
+              "position": [
+                3,
+                1
+              ]
+            }
+          },
+          "goal_success": false
+        }
+      },
+      {
+        "action": {
+          "name": "pickup_2"
+        },
+        "before": {
+          "agent_rc": [
+            2,
+            1
+          ],
+          "direction": 1,
+          "carrying": [],
+          "objects": {
+            "ashcan_0": {
+              "type": "ashcan",
+              "position": [
+                3,
+                4
+              ]
+            },
+            "countertop_0": {
+              "type": "countertop",
+              "position": [
+                3,
+                1
+              ]
+            },
+            "hamburger_0": {
+              "type": "hamburger",
+              "in_ashcan": false,
+              "position": [
+                3,
+                1
+              ]
+            },
+            "hamburger_1": {
+              "type": "hamburger",
+              "in_ashcan": false,
+              "position": [
+                3,
+                3
+              ]
+            },
+            "plate_0": {
+              "type": "plate",
+              "relations": {
+                "countertop_0": {
+                  "onTop": true
+                }
+              },
+              "position": [
+                3,
+                3
+              ]
+            },
+            "plate_1": {
+              "type": "plate",
+              "relations": {
+                "countertop_0": {
+                  "onTop": true
+                }
+              },
+              "position": [
+                3,
+                1
+              ]
+            }
+          },
+          "goal_success": false
+        },
+        "after": {
+          "agent_rc": [
+            2,
+            1
+          ],
+          "direction": 1,
+          "carrying": [
+            "hamburger_0"
+          ],
+          "objects": {
+            "ashcan_0": {
+              "type": "ashcan",
+              "position": [
+                3,
+                4
+              ]
+            },
+            "countertop_0": {
+              "type": "countertop",
+              "position": [
+                3,
+                1
+              ]
+            },
+            "hamburger_0": {
+              "type": "hamburger",
+              "in_ashcan": false,
+              "position": [
+                -1,
+                -1
+              ]
+            },
+            "hamburger_1": {
+              "type": "hamburger",
+              "in_ashcan": false,
+              "position": [
+                3,
+                3
+              ]
+            },
+            "plate_0": {
+              "type": "plate",
+              "relations": {
+                "countertop_0": {
+                  "onTop": true
+                }
+              },
+              "position": [
+                3,
+                3
+              ]
+            },
+            "plate_1": {
+              "type": "plate",
+              "relations": {
+                "countertop_0": {
+                  "onTop": true
+                }
+              },
+              "position": [
+                3,
+                1
+              ]
+            }
+          },
+          "goal_success": false
+        }
+      },
+      {
+        "action": {
+          "name": "left"
+        },
+        "before": {
+          "agent_rc": [
+            2,
+            1
+          ],
+          "direction": 1,
+          "carrying": [
+            "hamburger_0"
+          ],
+          "objects": {
+            "ashcan_0": {
+              "type": "ashcan",
+              "position": [
+                3,
+                4
+              ]
+            },
+            "countertop_0": {
+              "type": "countertop",
+              "position": [
+                3,
+                1
+              ]
+            },
+            "hamburger_0": {
+              "type": "hamburger",
+              "in_ashcan": false,
+              "position": [
+                -1,
+                -1
+              ]
+            },
+            "hamburger_1": {
+              "type": "hamburger",
+              "in_ashcan": false,
+              "position": [
+                3,
+                3
+              ]
+            },
+            "plate_0": {
+              "type": "plate",
+              "relations": {
+                "countertop_0": {
+                  "onTop": true
+                }
+              },
+              "position": [
+                3,
+                3
+              ]
+            },
+            "plate_1": {
+              "type": "plate",
+              "relations": {
+                "countertop_0": {
+                  "onTop": true
+                }
+              },
+              "position": [
+                3,
+                1
+              ]
+            }
+          },
+          "goal_success": false
+        },
+        "after": {
+          "agent_rc": [
+            2,
+            1
+          ],
+          "direction": 0,
+          "carrying": [
+            "hamburger_0"
+          ],
+          "objects": {
+            "ashcan_0": {
+              "type": "ashcan",
+              "position": [
+                3,
+                4
+              ]
+            },
+            "countertop_0": {
+              "type": "countertop",
+              "position": [
+                3,
+                1
+              ]
+            },
+            "hamburger_0": {
+              "type": "hamburger",
+              "in_ashcan": false,
+              "position": [
+                -1,
+                -1
+              ]
+            },
+            "hamburger_1": {
+              "type": "hamburger",
+              "in_ashcan": false,
+              "position": [
+                3,
+                3
+              ]
+            },
+            "plate_0": {
+              "type": "plate",
+              "relations": {
+                "countertop_0": {
+                  "onTop": true
+                }
+              },
+              "position": [
+                3,
+                3
+              ]
+            },
+            "plate_1": {
+              "type": "plate",
+              "relations": {
+                "countertop_0": {
+                  "onTop": true
+                }
+              },
+              "position": [
+                3,
+                1
+              ]
+            }
+          },
+          "goal_success": false
+        }
+      },
+      {
+        "action": {
+          "name": "forward"
+        },
+        "before": {
+          "agent_rc": [
+            2,
+            1
+          ],
+          "direction": 0,
+          "carrying": [
+            "hamburger_0"
+          ],
+          "objects": {
+            "ashcan_0": {
+              "type": "ashcan",
+              "position": [
+                3,
+                4
+              ]
+            },
+            "countertop_0": {
+              "type": "countertop",
+              "position": [
+                3,
+                1
+              ]
+            },
+            "hamburger_0": {
+              "type": "hamburger",
+              "in_ashcan": false,
+              "position": [
+                -1,
+                -1
+              ]
+            },
+            "hamburger_1": {
+              "type": "hamburger",
+              "in_ashcan": false,
+              "position": [
+                3,
+                3
+              ]
+            },
+            "plate_0": {
+              "type": "plate",
+              "relations": {
+                "countertop_0": {
+                  "onTop": true
+                }
+              },
+              "position": [
+                3,
+                3
+              ]
+            },
+            "plate_1": {
+              "type": "plate",
+              "relations": {
+                "countertop_0": {
+                  "onTop": true
+                }
+              },
+              "position": [
+                3,
+                1
+              ]
+            }
+          },
+          "goal_success": false
+        },
+        "after": {
+          "agent_rc": [
+            2,
+            2
+          ],
+          "direction": 0,
+          "carrying": [
+            "hamburger_0"
+          ],
+          "objects": {
+            "ashcan_0": {
+              "type": "ashcan",
+              "position": [
+                3,
+                4
+              ]
+            },
+            "countertop_0": {
+              "type": "countertop",
+              "position": [
+                3,
+                1
+              ]
+            },
+            "hamburger_0": {
+              "type": "hamburger",
+              "in_ashcan": false,
+              "position": [
+                -1,
+                -1
+              ]
+            },
+            "hamburger_1": {
+              "type": "hamburger",
+              "in_ashcan": false,
+              "position": [
+                3,
+                3
+              ]
+            },
+            "plate_0": {
+              "type": "plate",
+              "relations": {
+                "countertop_0": {
+                  "onTop": true
+                }
+              },
+              "position": [
+                3,
+                3
+              ]
+            },
+            "plate_1": {
+              "type": "plate",
+              "relations": {
+                "countertop_0": {
+                  "onTop": true
+                }
+              },
+              "position": [
+                3,
+                1
+              ]
+            }
+          },
+          "goal_success": false
+        }
+      },
+      {
+        "action": {
+          "name": "forward"
+        },
+        "before": {
+          "agent_rc": [
+            2,
+            2
+          ],
+          "direction": 0,
+          "carrying": [
+            "hamburger_0"
+          ],
+          "objects": {
+            "ashcan_0": {
+              "type": "ashcan",
+              "position": [
+                3,
+                4
+              ]
+            },
+            "countertop_0": {
+              "type": "countertop",
+              "position": [
+                3,
+                1
+              ]
+            },
+            "hamburger_0": {
+              "type": "hamburger",
+              "in_ashcan": false,
+              "position": [
+                -1,
+                -1
+              ]
+            },
+            "hamburger_1": {
+              "type": "hamburger",
+              "in_ashcan": false,
+              "position": [
+                3,
+                3
+              ]
+            },
+            "plate_0": {
+              "type": "plate",
+              "relations": {
+                "countertop_0": {
+                  "onTop": true
+                }
+              },
+              "position": [
+                3,
+                3
+              ]
+            },
+            "plate_1": {
+              "type": "plate",
+              "relations": {
+                "countertop_0": {
+                  "onTop": true
+                }
+              },
+              "position": [
+                3,
+                1
+              ]
+            }
+          },
+          "goal_success": false
+        },
+        "after": {
+          "agent_rc": [
+            2,
+            3
+          ],
+          "direction": 0,
+          "carrying": [
+            "hamburger_0"
+          ],
+          "objects": {
+            "ashcan_0": {
+              "type": "ashcan",
+              "position": [
+                3,
+                4
+              ]
+            },
+            "countertop_0": {
+              "type": "countertop",
+              "position": [
+                3,
+                1
+              ]
+            },
+            "hamburger_0": {
+              "type": "hamburger",
+              "in_ashcan": false,
+              "position": [
+                -1,
+                -1
+              ]
+            },
+            "hamburger_1": {
+              "type": "hamburger",
+              "in_ashcan": false,
+              "position": [
+                3,
+                3
+              ]
+            },
+            "plate_0": {
+              "type": "plate",
+              "relations": {
+                "countertop_0": {
+                  "onTop": true
+                }
+              },
+              "position": [
+                3,
+                3
+              ]
+            },
+            "plate_1": {
+              "type": "plate",
+              "relations": {
+                "countertop_0": {
+                  "onTop": true
+                }
+              },
+              "position": [
+                3,
+                1
+              ]
+            }
+          },
+          "goal_success": false
+        }
+      },
+      {
+        "action": {
+          "name": "forward"
+        },
+        "before": {
+          "agent_rc": [
+            2,
+            3
+          ],
+          "direction": 0,
+          "carrying": [
+            "hamburger_0"
+          ],
+          "objects": {
+            "ashcan_0": {
+              "type": "ashcan",
+              "position": [
+                3,
+                4
+              ]
+            },
+            "countertop_0": {
+              "type": "countertop",
+              "position": [
+                3,
+                1
+              ]
+            },
+            "hamburger_0": {
+              "type": "hamburger",
+              "in_ashcan": false,
+              "position": [
+                -1,
+                -1
+              ]
+            },
+            "hamburger_1": {
+              "type": "hamburger",
+              "in_ashcan": false,
+              "position": [
+                3,
+                3
+              ]
+            },
+            "plate_0": {
+              "type": "plate",
+              "relations": {
+                "countertop_0": {
+                  "onTop": true
+                }
+              },
+              "position": [
+                3,
+                3
+              ]
+            },
+            "plate_1": {
+              "type": "plate",
+              "relations": {
+                "countertop_0": {
+                  "onTop": true
+                }
+              },
+              "position": [
+                3,
+                1
+              ]
+            }
+          },
+          "goal_success": false
+        },
+        "after": {
+          "agent_rc": [
+            2,
+            4
+          ],
+          "direction": 0,
+          "carrying": [
+            "hamburger_0"
+          ],
+          "objects": {
+            "ashcan_0": {
+              "type": "ashcan",
+              "position": [
+                3,
+                4
+              ]
+            },
+            "countertop_0": {
+              "type": "countertop",
+              "position": [
+                3,
+                1
+              ]
+            },
+            "hamburger_0": {
+              "type": "hamburger",
+              "in_ashcan": false,
+              "position": [
+                -1,
+                -1
+              ]
+            },
+            "hamburger_1": {
+              "type": "hamburger",
+              "in_ashcan": false,
+              "position": [
+                3,
+                3
+              ]
+            },
+            "plate_0": {
+              "type": "plate",
+              "relations": {
+                "countertop_0": {
+                  "onTop": true
+                }
+              },
+              "position": [
+                3,
+                3
+              ]
+            },
+            "plate_1": {
+              "type": "plate",
+              "relations": {
+                "countertop_0": {
+                  "onTop": true
+                }
+              },
+              "position": [
+                3,
+                1
+              ]
+            }
+          },
+          "goal_success": false
+        }
+      },
+      {
+        "action": {
+          "name": "right"
+        },
+        "before": {
+          "agent_rc": [
+            2,
+            4
+          ],
+          "direction": 0,
+          "carrying": [
+            "hamburger_0"
+          ],
+          "objects": {
+            "ashcan_0": {
+              "type": "ashcan",
+              "position": [
+                3,
+                4
+              ]
+            },
+            "countertop_0": {
+              "type": "countertop",
+              "position": [
+                3,
+                1
+              ]
+            },
+            "hamburger_0": {
+              "type": "hamburger",
+              "in_ashcan": false,
+              "position": [
+                -1,
+                -1
+              ]
+            },
+            "hamburger_1": {
+              "type": "hamburger",
+              "in_ashcan": false,
+              "position": [
+                3,
+                3
+              ]
+            },
+            "plate_0": {
+              "type": "plate",
+              "relations": {
+                "countertop_0": {
+                  "onTop": true
+                }
+              },
+              "position": [
+                3,
+                3
+              ]
+            },
+            "plate_1": {
+              "type": "plate",
+              "relations": {
+                "countertop_0": {
+                  "onTop": true
+                }
+              },
+              "position": [
+                3,
+                1
+              ]
+            }
+          },
+          "goal_success": false
+        },
+        "after": {
+          "agent_rc": [
+            2,
+            4
+          ],
+          "direction": 1,
+          "carrying": [
+            "hamburger_0"
+          ],
+          "objects": {
+            "ashcan_0": {
+              "type": "ashcan",
+              "position": [
+                3,
+                4
+              ]
+            },
+            "countertop_0": {
+              "type": "countertop",
+              "position": [
+                3,
+                1
+              ]
+            },
+            "hamburger_0": {
+              "type": "hamburger",
+              "in_ashcan": false,
+              "position": [
+                -1,
+                -1
+              ]
+            },
+            "hamburger_1": {
+              "type": "hamburger",
+              "in_ashcan": false,
+              "position": [
+                3,
+                3
+              ]
+            },
+            "plate_0": {
+              "type": "plate",
+              "relations": {
+                "countertop_0": {
+                  "onTop": true
+                }
+              },
+              "position": [
+                3,
+                3
+              ]
+            },
+            "plate_1": {
+              "type": "plate",
+              "relations": {
+                "countertop_0": {
+                  "onTop": true
+                }
+              },
+              "position": [
+                3,
+                1
+              ]
+            }
+          },
+          "goal_success": false
+        }
+      },
+      {
+        "action": {
+          "name": "drop_in"
+        },
+        "before": {
+          "agent_rc": [
+            2,
+            4
+          ],
+          "direction": 1,
+          "carrying": [
+            "hamburger_0"
+          ],
+          "objects": {
+            "ashcan_0": {
+              "type": "ashcan",
+              "position": [
+                3,
+                4
+              ]
+            },
+            "countertop_0": {
+              "type": "countertop",
+              "position": [
+                3,
+                1
+              ]
+            },
+            "hamburger_0": {
+              "type": "hamburger",
+              "in_ashcan": false,
+              "position": [
+                -1,
+                -1
+              ]
+            },
+            "hamburger_1": {
+              "type": "hamburger",
+              "in_ashcan": false,
+              "position": [
+                3,
+                3
+              ]
+            },
+            "plate_0": {
+              "type": "plate",
+              "relations": {
+                "countertop_0": {
+                  "onTop": true
+                }
+              },
+              "position": [
+                3,
+                3
+              ]
+            },
+            "plate_1": {
+              "type": "plate",
+              "relations": {
+                "countertop_0": {
+                  "onTop": true
+                }
+              },
+              "position": [
+                3,
+                1
+              ]
+            }
+          },
+          "goal_success": false
+        },
+        "after": {
+          "agent_rc": [
+            2,
+            4
+          ],
+          "direction": 1,
+          "carrying": [],
+          "objects": {
+            "ashcan_0": {
+              "type": "ashcan",
+              "position": [
+                3,
+                4
+              ]
+            },
+            "countertop_0": {
+              "type": "countertop",
+              "position": [
+                3,
+                1
+              ]
+            },
+            "hamburger_0": {
+              "type": "hamburger",
+              "in_ashcan": true,
+              "position": [
+                3,
+                4
+              ]
+            },
+            "hamburger_1": {
+              "type": "hamburger",
+              "in_ashcan": false,
+              "position": [
+                3,
+                3
+              ]
+            },
+            "plate_0": {
+              "type": "plate",
+              "relations": {
+                "countertop_0": {
+                  "onTop": true
+                }
+              },
+              "position": [
+                3,
+                3
+              ]
+            },
+            "plate_1": {
+              "type": "plate",
+              "relations": {
+                "countertop_0": {
+                  "onTop": true
+                }
+              },
+              "position": [
+                3,
+                1
+              ]
+            }
+          },
+          "goal_success": false
+        }
+      },
+      {
+        "action": {
+          "name": "right"
+        },
+        "before": {
+          "agent_rc": [
+            2,
+            4
+          ],
+          "direction": 1,
+          "carrying": [],
+          "objects": {
+            "ashcan_0": {
+              "type": "ashcan",
+              "position": [
+                3,
+                4
+              ]
+            },
+            "countertop_0": {
+              "type": "countertop",
+              "position": [
+                3,
+                1
+              ]
+            },
+            "hamburger_0": {
+              "type": "hamburger",
+              "in_ashcan": true,
+              "position": [
+                3,
+                4
+              ]
+            },
+            "hamburger_1": {
+              "type": "hamburger",
+              "in_ashcan": false,
+              "position": [
+                3,
+                3
+              ]
+            },
+            "plate_0": {
+              "type": "plate",
+              "relations": {
+                "countertop_0": {
+                  "onTop": true
+                }
+              },
+              "position": [
+                3,
+                3
+              ]
+            },
+            "plate_1": {
+              "type": "plate",
+              "relations": {
+                "countertop_0": {
+                  "onTop": true
+                }
+              },
+              "position": [
+                3,
+                1
+              ]
+            }
+          },
+          "goal_success": false
+        },
+        "after": {
+          "agent_rc": [
+            2,
+            4
+          ],
+          "direction": 2,
+          "carrying": [],
+          "objects": {
+            "ashcan_0": {
+              "type": "ashcan",
+              "position": [
+                3,
+                4
+              ]
+            },
+            "countertop_0": {
+              "type": "countertop",
+              "position": [
+                3,
+                1
+              ]
+            },
+            "hamburger_0": {
+              "type": "hamburger",
+              "in_ashcan": true,
+              "position": [
+                3,
+                4
+              ]
+            },
+            "hamburger_1": {
+              "type": "hamburger",
+              "in_ashcan": false,
+              "position": [
+                3,
+                3
+              ]
+            },
+            "plate_0": {
+              "type": "plate",
+              "relations": {
+                "countertop_0": {
+                  "onTop": true
+                }
+              },
+              "position": [
+                3,
+                3
+              ]
+            },
+            "plate_1": {
+              "type": "plate",
+              "relations": {
+                "countertop_0": {
+                  "onTop": true
+                }
+              },
+              "position": [
+                3,
+                1
+              ]
+            }
+          },
+          "goal_success": false
+        }
+      },
+      {
+        "action": {
+          "name": "forward"
+        },
+        "before": {
+          "agent_rc": [
+            2,
+            4
+          ],
+          "direction": 2,
+          "carrying": [],
+          "objects": {
+            "ashcan_0": {
+              "type": "ashcan",
+              "position": [
+                3,
+                4
+              ]
+            },
+            "countertop_0": {
+              "type": "countertop",
+              "position": [
+                3,
+                1
+              ]
+            },
+            "hamburger_0": {
+              "type": "hamburger",
+              "in_ashcan": true,
+              "position": [
+                3,
+                4
+              ]
+            },
+            "hamburger_1": {
+              "type": "hamburger",
+              "in_ashcan": false,
+              "position": [
+                3,
+                3
+              ]
+            },
+            "plate_0": {
+              "type": "plate",
+              "relations": {
+                "countertop_0": {
+                  "onTop": true
+                }
+              },
+              "position": [
+                3,
+                3
+              ]
+            },
+            "plate_1": {
+              "type": "plate",
+              "relations": {
+                "countertop_0": {
+                  "onTop": true
+                }
+              },
+              "position": [
+                3,
+                1
+              ]
+            }
+          },
+          "goal_success": false
+        },
+        "after": {
+          "agent_rc": [
+            2,
+            3
+          ],
+          "direction": 2,
+          "carrying": [],
+          "objects": {
+            "ashcan_0": {
+              "type": "ashcan",
+              "position": [
+                3,
+                4
+              ]
+            },
+            "countertop_0": {
+              "type": "countertop",
+              "position": [
+                3,
+                1
+              ]
+            },
+            "hamburger_0": {
+              "type": "hamburger",
+              "in_ashcan": true,
+              "position": [
+                3,
+                4
+              ]
+            },
+            "hamburger_1": {
+              "type": "hamburger",
+              "in_ashcan": false,
+              "position": [
+                3,
+                3
+              ]
+            },
+            "plate_0": {
+              "type": "plate",
+              "relations": {
+                "countertop_0": {
+                  "onTop": true
+                }
+              },
+              "position": [
+                3,
+                3
+              ]
+            },
+            "plate_1": {
+              "type": "plate",
+              "relations": {
+                "countertop_0": {
+                  "onTop": true
+                }
+              },
+              "position": [
+                3,
+                1
+              ]
+            }
+          },
+          "goal_success": false
+        }
+      },
+      {
+        "action": {
+          "name": "left"
+        },
+        "before": {
+          "agent_rc": [
+            2,
+            3
+          ],
+          "direction": 2,
+          "carrying": [],
+          "objects": {
+            "ashcan_0": {
+              "type": "ashcan",
+              "position": [
+                3,
+                4
+              ]
+            },
+            "countertop_0": {
+              "type": "countertop",
+              "position": [
+                3,
+                1
+              ]
+            },
+            "hamburger_0": {
+              "type": "hamburger",
+              "in_ashcan": true,
+              "position": [
+                3,
+                4
+              ]
+            },
+            "hamburger_1": {
+              "type": "hamburger",
+              "in_ashcan": false,
+              "position": [
+                3,
+                3
+              ]
+            },
+            "plate_0": {
+              "type": "plate",
+              "relations": {
+                "countertop_0": {
+                  "onTop": true
+                }
+              },
+              "position": [
+                3,
+                3
+              ]
+            },
+            "plate_1": {
+              "type": "plate",
+              "relations": {
+                "countertop_0": {
+                  "onTop": true
+                }
+              },
+              "position": [
+                3,
+                1
+              ]
+            }
+          },
+          "goal_success": false
+        },
+        "after": {
+          "agent_rc": [
+            2,
+            3
+          ],
+          "direction": 1,
+          "carrying": [],
+          "objects": {
+            "ashcan_0": {
+              "type": "ashcan",
+              "position": [
+                3,
+                4
+              ]
+            },
+            "countertop_0": {
+              "type": "countertop",
+              "position": [
+                3,
+                1
+              ]
+            },
+            "hamburger_0": {
+              "type": "hamburger",
+              "in_ashcan": true,
+              "position": [
+                3,
+                4
+              ]
+            },
+            "hamburger_1": {
+              "type": "hamburger",
+              "in_ashcan": false,
+              "position": [
+                3,
+                3
+              ]
+            },
+            "plate_0": {
+              "type": "plate",
+              "relations": {
+                "countertop_0": {
+                  "onTop": true
+                }
+              },
+              "position": [
+                3,
+                3
+              ]
+            },
+            "plate_1": {
+              "type": "plate",
+              "relations": {
+                "countertop_0": {
+                  "onTop": true
+                }
+              },
+              "position": [
+                3,
+                1
+              ]
+            }
+          },
+          "goal_success": false
+        }
+      },
+      {
+        "action": {
+          "name": "pickup_2"
+        },
+        "before": {
+          "agent_rc": [
+            2,
+            3
+          ],
+          "direction": 1,
+          "carrying": [],
+          "objects": {
+            "ashcan_0": {
+              "type": "ashcan",
+              "position": [
+                3,
+                4
+              ]
+            },
+            "countertop_0": {
+              "type": "countertop",
+              "position": [
+                3,
+                1
+              ]
+            },
+            "hamburger_0": {
+              "type": "hamburger",
+              "in_ashcan": true,
+              "position": [
+                3,
+                4
+              ]
+            },
+            "hamburger_1": {
+              "type": "hamburger",
+              "in_ashcan": false,
+              "position": [
+                3,
+                3
+              ]
+            },
+            "plate_0": {
+              "type": "plate",
+              "relations": {
+                "countertop_0": {
+                  "onTop": true
+                }
+              },
+              "position": [
+                3,
+                3
+              ]
+            },
+            "plate_1": {
+              "type": "plate",
+              "relations": {
+                "countertop_0": {
+                  "onTop": true
+                }
+              },
+              "position": [
+                3,
+                1
+              ]
+            }
+          },
+          "goal_success": false
+        },
+        "after": {
+          "agent_rc": [
+            2,
+            3
+          ],
+          "direction": 1,
+          "carrying": [
+            "hamburger_1"
+          ],
+          "objects": {
+            "ashcan_0": {
+              "type": "ashcan",
+              "position": [
+                3,
+                4
+              ]
+            },
+            "countertop_0": {
+              "type": "countertop",
+              "position": [
+                3,
+                1
+              ]
+            },
+            "hamburger_0": {
+              "type": "hamburger",
+              "in_ashcan": true,
+              "position": [
+                3,
+                4
+              ]
+            },
+            "hamburger_1": {
+              "type": "hamburger",
+              "in_ashcan": false,
+              "position": [
+                -1,
+                -1
+              ]
+            },
+            "plate_0": {
+              "type": "plate",
+              "relations": {
+                "countertop_0": {
+                  "onTop": true
+                }
+              },
+              "position": [
+                3,
+                3
+              ]
+            },
+            "plate_1": {
+              "type": "plate",
+              "relations": {
+                "countertop_0": {
+                  "onTop": true
+                }
+              },
+              "position": [
+                3,
+                1
+              ]
+            }
+          },
+          "goal_success": false
+        }
+      },
+      {
+        "action": {
+          "name": "left"
+        },
+        "before": {
+          "agent_rc": [
+            2,
+            3
+          ],
+          "direction": 1,
+          "carrying": [
+            "hamburger_1"
+          ],
+          "objects": {
+            "ashcan_0": {
+              "type": "ashcan",
+              "position": [
+                3,
+                4
+              ]
+            },
+            "countertop_0": {
+              "type": "countertop",
+              "position": [
+                3,
+                1
+              ]
+            },
+            "hamburger_0": {
+              "type": "hamburger",
+              "in_ashcan": true,
+              "position": [
+                3,
+                4
+              ]
+            },
+            "hamburger_1": {
+              "type": "hamburger",
+              "in_ashcan": false,
+              "position": [
+                -1,
+                -1
+              ]
+            },
+            "plate_0": {
+              "type": "plate",
+              "relations": {
+                "countertop_0": {
+                  "onTop": true
+                }
+              },
+              "position": [
+                3,
+                3
+              ]
+            },
+            "plate_1": {
+              "type": "plate",
+              "relations": {
+                "countertop_0": {
+                  "onTop": true
+                }
+              },
+              "position": [
+                3,
+                1
+              ]
+            }
+          },
+          "goal_success": false
+        },
+        "after": {
+          "agent_rc": [
+            2,
+            3
+          ],
+          "direction": 0,
+          "carrying": [
+            "hamburger_1"
+          ],
+          "objects": {
+            "ashcan_0": {
+              "type": "ashcan",
+              "position": [
+                3,
+                4
+              ]
+            },
+            "countertop_0": {
+              "type": "countertop",
+              "position": [
+                3,
+                1
+              ]
+            },
+            "hamburger_0": {
+              "type": "hamburger",
+              "in_ashcan": true,
+              "position": [
+                3,
+                4
+              ]
+            },
+            "hamburger_1": {
+              "type": "hamburger",
+              "in_ashcan": false,
+              "position": [
+                -1,
+                -1
+              ]
+            },
+            "plate_0": {
+              "type": "plate",
+              "relations": {
+                "countertop_0": {
+                  "onTop": true
+                }
+              },
+              "position": [
+                3,
+                3
+              ]
+            },
+            "plate_1": {
+              "type": "plate",
+              "relations": {
+                "countertop_0": {
+                  "onTop": true
+                }
+              },
+              "position": [
+                3,
+                1
+              ]
+            }
+          },
+          "goal_success": false
+        }
+      },
+      {
+        "action": {
+          "name": "forward"
+        },
+        "before": {
+          "agent_rc": [
+            2,
+            3
+          ],
+          "direction": 0,
+          "carrying": [
+            "hamburger_1"
+          ],
+          "objects": {
+            "ashcan_0": {
+              "type": "ashcan",
+              "position": [
+                3,
+                4
+              ]
+            },
+            "countertop_0": {
+              "type": "countertop",
+              "position": [
+                3,
+                1
+              ]
+            },
+            "hamburger_0": {
+              "type": "hamburger",
+              "in_ashcan": true,
+              "position": [
+                3,
+                4
+              ]
+            },
+            "hamburger_1": {
+              "type": "hamburger",
+              "in_ashcan": false,
+              "position": [
+                -1,
+                -1
+              ]
+            },
+            "plate_0": {
+              "type": "plate",
+              "relations": {
+                "countertop_0": {
+                  "onTop": true
+                }
+              },
+              "position": [
+                3,
+                3
+              ]
+            },
+            "plate_1": {
+              "type": "plate",
+              "relations": {
+                "countertop_0": {
+                  "onTop": true
+                }
+              },
+              "position": [
+                3,
+                1
+              ]
+            }
+          },
+          "goal_success": false
+        },
+        "after": {
+          "agent_rc": [
+            2,
+            4
+          ],
+          "direction": 0,
+          "carrying": [
+            "hamburger_1"
+          ],
+          "objects": {
+            "ashcan_0": {
+              "type": "ashcan",
+              "position": [
+                3,
+                4
+              ]
+            },
+            "countertop_0": {
+              "type": "countertop",
+              "position": [
+                3,
+                1
+              ]
+            },
+            "hamburger_0": {
+              "type": "hamburger",
+              "in_ashcan": true,
+              "position": [
+                3,
+                4
+              ]
+            },
+            "hamburger_1": {
+              "type": "hamburger",
+              "in_ashcan": false,
+              "position": [
+                -1,
+                -1
+              ]
+            },
+            "plate_0": {
+              "type": "plate",
+              "relations": {
+                "countertop_0": {
+                  "onTop": true
+                }
+              },
+              "position": [
+                3,
+                3
+              ]
+            },
+            "plate_1": {
+              "type": "plate",
+              "relations": {
+                "countertop_0": {
+                  "onTop": true
+                }
+              },
+              "position": [
+                3,
+                1
+              ]
+            }
+          },
+          "goal_success": false
+        }
+      },
+      {
+        "action": {
+          "name": "right"
+        },
+        "before": {
+          "agent_rc": [
+            2,
+            4
+          ],
+          "direction": 0,
+          "carrying": [
+            "hamburger_1"
+          ],
+          "objects": {
+            "ashcan_0": {
+              "type": "ashcan",
+              "position": [
+                3,
+                4
+              ]
+            },
+            "countertop_0": {
+              "type": "countertop",
+              "position": [
+                3,
+                1
+              ]
+            },
+            "hamburger_0": {
+              "type": "hamburger",
+              "in_ashcan": true,
+              "position": [
+                3,
+                4
+              ]
+            },
+            "hamburger_1": {
+              "type": "hamburger",
+              "in_ashcan": false,
+              "position": [
+                -1,
+                -1
+              ]
+            },
+            "plate_0": {
+              "type": "plate",
+              "relations": {
+                "countertop_0": {
+                  "onTop": true
+                }
+              },
+              "position": [
+                3,
+                3
+              ]
+            },
+            "plate_1": {
+              "type": "plate",
+              "relations": {
+                "countertop_0": {
+                  "onTop": true
+                }
+              },
+              "position": [
+                3,
+                1
+              ]
+            }
+          },
+          "goal_success": false
+        },
+        "after": {
+          "agent_rc": [
+            2,
+            4
+          ],
+          "direction": 1,
+          "carrying": [
+            "hamburger_1"
+          ],
+          "objects": {
+            "ashcan_0": {
+              "type": "ashcan",
+              "position": [
+                3,
+                4
+              ]
+            },
+            "countertop_0": {
+              "type": "countertop",
+              "position": [
+                3,
+                1
+              ]
+            },
+            "hamburger_0": {
+              "type": "hamburger",
+              "in_ashcan": true,
+              "position": [
+                3,
+                4
+              ]
+            },
+            "hamburger_1": {
+              "type": "hamburger",
+              "in_ashcan": false,
+              "position": [
+                -1,
+                -1
+              ]
+            },
+            "plate_0": {
+              "type": "plate",
+              "relations": {
+                "countertop_0": {
+                  "onTop": true
+                }
+              },
+              "position": [
+                3,
+                3
+              ]
+            },
+            "plate_1": {
+              "type": "plate",
+              "relations": {
+                "countertop_0": {
+                  "onTop": true
+                }
+              },
+              "position": [
+                3,
+                1
+              ]
+            }
+          },
+          "goal_success": false
+        }
+      },
+      {
+        "action": {
+          "name": "drop_in"
+        },
+        "before": {
+          "agent_rc": [
+            2,
+            4
+          ],
+          "direction": 1,
+          "carrying": [
+            "hamburger_1"
+          ],
+          "objects": {
+            "ashcan_0": {
+              "type": "ashcan",
+              "position": [
+                3,
+                4
+              ]
+            },
+            "countertop_0": {
+              "type": "countertop",
+              "position": [
+                3,
+                1
+              ]
+            },
+            "hamburger_0": {
+              "type": "hamburger",
+              "in_ashcan": true,
+              "position": [
+                3,
+                4
+              ]
+            },
+            "hamburger_1": {
+              "type": "hamburger",
+              "in_ashcan": false,
+              "position": [
+                -1,
+                -1
+              ]
+            },
+            "plate_0": {
+              "type": "plate",
+              "relations": {
+                "countertop_0": {
+                  "onTop": true
+                }
+              },
+              "position": [
+                3,
+                3
+              ]
+            },
+            "plate_1": {
+              "type": "plate",
+              "relations": {
+                "countertop_0": {
+                  "onTop": true
+                }
+              },
+              "position": [
+                3,
+                1
+              ]
+            }
+          },
+          "goal_success": false
+        },
+        "after": {
+          "agent_rc": [
+            2,
+            4
+          ],
+          "direction": 1,
+          "carrying": [],
+          "objects": {
+            "ashcan_0": {
+              "type": "ashcan",
+              "position": [
+                3,
+                4
+              ]
+            },
+            "countertop_0": {
+              "type": "countertop",
+              "position": [
+                3,
+                1
+              ]
+            },
+            "hamburger_0": {
+              "type": "hamburger",
+              "in_ashcan": true,
+              "position": [
+                3,
+                4
+              ]
+            },
+            "hamburger_1": {
+              "type": "hamburger",
+              "in_ashcan": true,
+              "position": [
+                3,
+                4
+              ]
+            },
+            "plate_0": {
+              "type": "plate",
+              "relations": {
+                "countertop_0": {
+                  "onTop": true
+                }
+              },
+              "position": [
+                3,
+                3
+              ]
+            },
+            "plate_1": {
+              "type": "plate",
+              "relations": {
+                "countertop_0": {
+                  "onTop": true
+                }
+              },
+              "position": [
+                3,
+                1
+              ]
+            }
+          },
+          "goal_success": true
+        }
+      }
+    ],
+    "frames": [
+      {
+        "sha256": "d76cb7f983c56ef24b74dfafe61c6b289ee35995305a01c73ee67683e879d68a"
+      },
+      {
+        "sha256": "174553669fac5150bef74a4e77023294b29a5f1dd7fdbeb426e27a6793d1df87"
+      },
+      {
+        "sha256": "93cb29c8b051115865b5e46bf1727c370fa6dca31137d158498616359521998b"
+      },
+      {
+        "sha256": "6e427251dd31c8bec67dac18f33cb2680561df4e3e2f629baf2f4d59c61162d4"
+      },
+      {
+        "sha256": "8344409de8ae04cef6ea3595505989470460d13961d8d2b92c55a1ba1dbda2d8"
+      },
+      {
+        "sha256": "a746e2fe793b99211b93b9634f50c16d5241180c2877687341f5e6cfbde07916"
+      },
+      {
+        "sha256": "2507166fb8fed95662caa2b433d0e19256be4e5e25f04a33c92df32e21de1774"
+      },
+      {
+        "sha256": "c06ac008d6a2b3595f2f6ba244d2247aec3408666dd8c4f49215524908dcb9bd"
+      },
+      {
+        "sha256": "a4bb04e18554b165832e767cd8bcf6d1505979d2f39318371923d798ed53cb42"
+      },
+      {
+        "sha256": "c121f03649fc80f62f0c7b22c8a6342cdad3cade4e737892b76eef1bc8ca0e3d"
+      },
+      {
+        "sha256": "c65bc344c9e951afadd48f3ea93ef4f612c6b9863f5694d4aadf390bea307d4e"
+      },
+      {
+        "sha256": "f10ea904e37efc812faff15b75fc40dea5c687500beff77942a7b8100dac19f4"
+      },
+      {
+        "sha256": "71d65903b2fd3baf94834b566e659928c609c400e77c65d803f22d0e1ed3f874"
+      },
+      {
+        "sha256": "90832d89f77d9f22bc75a7509c3c5213d274233203980fe887cc8a6e8e773ce9"
+      },
+      {
+        "sha256": "0f6fa1ea5018400c1dd7fdc4d537031d773c5d609bdf46e5d3f2698b2e71f03c"
+      },
+      {
+        "sha256": "cd287a4cc49358747ea24a067e97caa98576311643efc3fbfae8f3379fa7fb2e"
+      },
+      {
+        "sha256": "57ff71578f4e3d05ab68ee56572cdd4803c462df93454166faec346e8fa26f23"
+      },
+      {
+        "sha256": "2ec69fee0a69d3b6e504e66d7ee48dcd767dfb29394c876ea676658646f59cb2"
+      },
+      {
+        "sha256": "b8ffa54a569059f679a31b335cab6ff94658bcb430e4ba03cb67045fcb4710f3"
+      }
+    ]
+  },
+  "optimal_action_count": 18
+}

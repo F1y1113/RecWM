@@ -1,0 +1,1046 @@
+{
+  "task": "packages_global",
+  "episode": "packages_grid16_traj1616",
+  "start_frame": 0,
+  "replay": {
+    "room_size": 16,
+    "coordinate_order": "row,col",
+    "direction_order": [
+      "east",
+      "south",
+      "west",
+      "north"
+    ],
+    "initial_state": {
+      "agent_rc": [
+        11,
+        11
+      ],
+      "direction": 2,
+      "carrying": [],
+      "objects": {
+        "package_0": {
+          "type": "package",
+          "position": [
+            9,
+            14
+          ],
+          "open": false
+        },
+        "package_1": {
+          "type": "package",
+          "position": [
+            11,
+            8
+          ],
+          "open": false
+        }
+      },
+      "goal_success": false
+    },
+    "transitions": [
+      {
+        "action": {
+          "name": "right"
+        },
+        "before": {
+          "agent_rc": [
+            11,
+            11
+          ],
+          "direction": 2,
+          "carrying": [],
+          "objects": {
+            "package_0": {
+              "type": "package",
+              "position": [
+                9,
+                14
+              ],
+              "open": false
+            },
+            "package_1": {
+              "type": "package",
+              "position": [
+                11,
+                8
+              ],
+              "open": false
+            }
+          },
+          "goal_success": false
+        },
+        "after": {
+          "agent_rc": [
+            11,
+            11
+          ],
+          "direction": 3,
+          "carrying": [],
+          "objects": {
+            "package_0": {
+              "type": "package",
+              "position": [
+                9,
+                14
+              ],
+              "open": false
+            },
+            "package_1": {
+              "type": "package",
+              "position": [
+                11,
+                8
+              ],
+              "open": false
+            }
+          },
+          "goal_success": false
+        }
+      },
+      {
+        "action": {
+          "name": "forward"
+        },
+        "before": {
+          "agent_rc": [
+            11,
+            11
+          ],
+          "direction": 3,
+          "carrying": [],
+          "objects": {
+            "package_0": {
+              "type": "package",
+              "position": [
+                9,
+                14
+              ],
+              "open": false
+            },
+            "package_1": {
+              "type": "package",
+              "position": [
+                11,
+                8
+              ],
+              "open": false
+            }
+          },
+          "goal_success": false
+        },
+        "after": {
+          "agent_rc": [
+            10,
+            11
+          ],
+          "direction": 3,
+          "carrying": [],
+          "objects": {
+            "package_0": {
+              "type": "package",
+              "position": [
+                9,
+                14
+              ],
+              "open": false
+            },
+            "package_1": {
+              "type": "package",
+              "position": [
+                11,
+                8
+              ],
+              "open": false
+            }
+          },
+          "goal_success": false
+        }
+      },
+      {
+        "action": {
+          "name": "forward"
+        },
+        "before": {
+          "agent_rc": [
+            10,
+            11
+          ],
+          "direction": 3,
+          "carrying": [],
+          "objects": {
+            "package_0": {
+              "type": "package",
+              "position": [
+                9,
+                14
+              ],
+              "open": false
+            },
+            "package_1": {
+              "type": "package",
+              "position": [
+                11,
+                8
+              ],
+              "open": false
+            }
+          },
+          "goal_success": false
+        },
+        "after": {
+          "agent_rc": [
+            9,
+            11
+          ],
+          "direction": 3,
+          "carrying": [],
+          "objects": {
+            "package_0": {
+              "type": "package",
+              "position": [
+                9,
+                14
+              ],
+              "open": false
+            },
+            "package_1": {
+              "type": "package",
+              "position": [
+                11,
+                8
+              ],
+              "open": false
+            }
+          },
+          "goal_success": false
+        }
+      },
+      {
+        "action": {
+          "name": "right"
+        },
+        "before": {
+          "agent_rc": [
+            9,
+            11
+          ],
+          "direction": 3,
+          "carrying": [],
+          "objects": {
+            "package_0": {
+              "type": "package",
+              "position": [
+                9,
+                14
+              ],
+              "open": false
+            },
+            "package_1": {
+              "type": "package",
+              "position": [
+                11,
+                8
+              ],
+              "open": false
+            }
+          },
+          "goal_success": false
+        },
+        "after": {
+          "agent_rc": [
+            9,
+            11
+          ],
+          "direction": 0,
+          "carrying": [],
+          "objects": {
+            "package_0": {
+              "type": "package",
+              "position": [
+                9,
+                14
+              ],
+              "open": false
+            },
+            "package_1": {
+              "type": "package",
+              "position": [
+                11,
+                8
+              ],
+              "open": false
+            }
+          },
+          "goal_success": false
+        }
+      },
+      {
+        "action": {
+          "name": "forward"
+        },
+        "before": {
+          "agent_rc": [
+            9,
+            11
+          ],
+          "direction": 0,
+          "carrying": [],
+          "objects": {
+            "package_0": {
+              "type": "package",
+              "position": [
+                9,
+                14
+              ],
+              "open": false
+            },
+            "package_1": {
+              "type": "package",
+              "position": [
+                11,
+                8
+              ],
+              "open": false
+            }
+          },
+          "goal_success": false
+        },
+        "after": {
+          "agent_rc": [
+            9,
+            12
+          ],
+          "direction": 0,
+          "carrying": [],
+          "objects": {
+            "package_0": {
+              "type": "package",
+              "position": [
+                9,
+                14
+              ],
+              "open": false
+            },
+            "package_1": {
+              "type": "package",
+              "position": [
+                11,
+                8
+              ],
+              "open": false
+            }
+          },
+          "goal_success": false
+        }
+      },
+      {
+        "action": {
+          "name": "forward"
+        },
+        "before": {
+          "agent_rc": [
+            9,
+            12
+          ],
+          "direction": 0,
+          "carrying": [],
+          "objects": {
+            "package_0": {
+              "type": "package",
+              "position": [
+                9,
+                14
+              ],
+              "open": false
+            },
+            "package_1": {
+              "type": "package",
+              "position": [
+                11,
+                8
+              ],
+              "open": false
+            }
+          },
+          "goal_success": false
+        },
+        "after": {
+          "agent_rc": [
+            9,
+            13
+          ],
+          "direction": 0,
+          "carrying": [],
+          "objects": {
+            "package_0": {
+              "type": "package",
+              "position": [
+                9,
+                14
+              ],
+              "open": false
+            },
+            "package_1": {
+              "type": "package",
+              "position": [
+                11,
+                8
+              ],
+              "open": false
+            }
+          },
+          "goal_success": false
+        }
+      },
+      {
+        "action": {
+          "name": "open"
+        },
+        "before": {
+          "agent_rc": [
+            9,
+            13
+          ],
+          "direction": 0,
+          "carrying": [],
+          "objects": {
+            "package_0": {
+              "type": "package",
+              "position": [
+                9,
+                14
+              ],
+              "open": false
+            },
+            "package_1": {
+              "type": "package",
+              "position": [
+                11,
+                8
+              ],
+              "open": false
+            }
+          },
+          "goal_success": false
+        },
+        "after": {
+          "agent_rc": [
+            9,
+            13
+          ],
+          "direction": 0,
+          "carrying": [],
+          "objects": {
+            "package_0": {
+              "type": "package",
+              "position": [
+                9,
+                14
+              ],
+              "open": true
+            },
+            "package_1": {
+              "type": "package",
+              "position": [
+                11,
+                8
+              ],
+              "open": false
+            }
+          },
+          "goal_success": false
+        }
+      },
+      {
+        "action": {
+          "name": "right"
+        },
+        "before": {
+          "agent_rc": [
+            9,
+            13
+          ],
+          "direction": 0,
+          "carrying": [],
+          "objects": {
+            "package_0": {
+              "type": "package",
+              "position": [
+                9,
+                14
+              ],
+              "open": true
+            },
+            "package_1": {
+              "type": "package",
+              "position": [
+                11,
+                8
+              ],
+              "open": false
+            }
+          },
+          "goal_success": false
+        },
+        "after": {
+          "agent_rc": [
+            9,
+            13
+          ],
+          "direction": 1,
+          "carrying": [],
+          "objects": {
+            "package_0": {
+              "type": "package",
+              "position": [
+                9,
+                14
+              ],
+              "open": true
+            },
+            "package_1": {
+              "type": "package",
+              "position": [
+                11,
+                8
+              ],
+              "open": false
+            }
+          },
+          "goal_success": false
+        }
+      },
+      {
+        "action": {
+          "name": "forward"
+        },
+        "before": {
+          "agent_rc": [
+            9,
+            13
+          ],
+          "direction": 1,
+          "carrying": [],
+          "objects": {
+            "package_0": {
+              "type": "package",
+              "position": [
+                9,
+                14
+              ],
+              "open": true
+            },
+            "package_1": {
+              "type": "package",
+              "position": [
+                11,
+                8
+              ],
+              "open": false
+            }
+          },
+          "goal_success": false
+        },
+        "after": {
+          "agent_rc": [
+            10,
+            13
+          ],
+          "direction": 1,
+          "carrying": [],
+          "objects": {
+            "package_0": {
+              "type": "package",
+              "position": [
+                9,
+                14
+              ],
+              "open": true
+            },
+            "package_1": {
+              "type": "package",
+              "position": [
+                11,
+                8
+              ],
+              "open": false
+            }
+          },
+          "goal_success": false
+        }
+      },
+      {
+        "action": {
+          "name": "forward"
+        },
+        "before": {
+          "agent_rc": [
+            10,
+            13
+          ],
+          "direction": 1,
+          "carrying": [],
+          "objects": {
+            "package_0": {
+              "type": "package",
+              "position": [
+                9,
+                14
+              ],
+              "open": true
+            },
+            "package_1": {
+              "type": "package",
+              "position": [
+                11,
+                8
+              ],
+              "open": false
+            }
+          },
+          "goal_success": false
+        },
+        "after": {
+          "agent_rc": [
+            11,
+            13
+          ],
+          "direction": 1,
+          "carrying": [],
+          "objects": {
+            "package_0": {
+              "type": "package",
+              "position": [
+                9,
+                14
+              ],
+              "open": true
+            },
+            "package_1": {
+              "type": "package",
+              "position": [
+                11,
+                8
+              ],
+              "open": false
+            }
+          },
+          "goal_success": false
+        }
+      },
+      {
+        "action": {
+          "name": "right"
+        },
+        "before": {
+          "agent_rc": [
+            11,
+            13
+          ],
+          "direction": 1,
+          "carrying": [],
+          "objects": {
+            "package_0": {
+              "type": "package",
+              "position": [
+                9,
+                14
+              ],
+              "open": true
+            },
+            "package_1": {
+              "type": "package",
+              "position": [
+                11,
+                8
+              ],
+              "open": false
+            }
+          },
+          "goal_success": false
+        },
+        "after": {
+          "agent_rc": [
+            11,
+            13
+          ],
+          "direction": 2,
+          "carrying": [],
+          "objects": {
+            "package_0": {
+              "type": "package",
+              "position": [
+                9,
+                14
+              ],
+              "open": true
+            },
+            "package_1": {
+              "type": "package",
+              "position": [
+                11,
+                8
+              ],
+              "open": false
+            }
+          },
+          "goal_success": false
+        }
+      },
+      {
+        "action": {
+          "name": "forward"
+        },
+        "before": {
+          "agent_rc": [
+            11,
+            13
+          ],
+          "direction": 2,
+          "carrying": [],
+          "objects": {
+            "package_0": {
+              "type": "package",
+              "position": [
+                9,
+                14
+              ],
+              "open": true
+            },
+            "package_1": {
+              "type": "package",
+              "position": [
+                11,
+                8
+              ],
+              "open": false
+            }
+          },
+          "goal_success": false
+        },
+        "after": {
+          "agent_rc": [
+            11,
+            12
+          ],
+          "direction": 2,
+          "carrying": [],
+          "objects": {
+            "package_0": {
+              "type": "package",
+              "position": [
+                9,
+                14
+              ],
+              "open": true
+            },
+            "package_1": {
+              "type": "package",
+              "position": [
+                11,
+                8
+              ],
+              "open": false
+            }
+          },
+          "goal_success": false
+        }
+      },
+      {
+        "action": {
+          "name": "forward"
+        },
+        "before": {
+          "agent_rc": [
+            11,
+            12
+          ],
+          "direction": 2,
+          "carrying": [],
+          "objects": {
+            "package_0": {
+              "type": "package",
+              "position": [
+                9,
+                14
+              ],
+              "open": true
+            },
+            "package_1": {
+              "type": "package",
+              "position": [
+                11,
+                8
+              ],
+              "open": false
+            }
+          },
+          "goal_success": false
+        },
+        "after": {
+          "agent_rc": [
+            11,
+            11
+          ],
+          "direction": 2,
+          "carrying": [],
+          "objects": {
+            "package_0": {
+              "type": "package",
+              "position": [
+                9,
+                14
+              ],
+              "open": true
+            },
+            "package_1": {
+              "type": "package",
+              "position": [
+                11,
+                8
+              ],
+              "open": false
+            }
+          },
+          "goal_success": false
+        }
+      },
+      {
+        "action": {
+          "name": "forward"
+        },
+        "before": {
+          "agent_rc": [
+            11,
+            11
+          ],
+          "direction": 2,
+          "carrying": [],
+          "objects": {
+            "package_0": {
+              "type": "package",
+              "position": [
+                9,
+                14
+              ],
+              "open": true
+            },
+            "package_1": {
+              "type": "package",
+              "position": [
+                11,
+                8
+              ],
+              "open": false
+            }
+          },
+          "goal_success": false
+        },
+        "after": {
+          "agent_rc": [
+            11,
+            10
+          ],
+          "direction": 2,
+          "carrying": [],
+          "objects": {
+            "package_0": {
+              "type": "package",
+              "position": [
+                9,
+                14
+              ],
+              "open": true
+            },
+            "package_1": {
+              "type": "package",
+              "position": [
+                11,
+                8
+              ],
+              "open": false
+            }
+          },
+          "goal_success": false
+        }
+      },
+      {
+        "action": {
+          "name": "forward"
+        },
+        "before": {
+          "agent_rc": [
+            11,
+            10
+          ],
+          "direction": 2,
+          "carrying": [],
+          "objects": {
+            "package_0": {
+              "type": "package",
+              "position": [
+                9,
+                14
+              ],
+              "open": true
+            },
+            "package_1": {
+              "type": "package",
+              "position": [
+                11,
+                8
+              ],
+              "open": false
+            }
+          },
+          "goal_success": false
+        },
+        "after": {
+          "agent_rc": [
+            11,
+            9
+          ],
+          "direction": 2,
+          "carrying": [],
+          "objects": {
+            "package_0": {
+              "type": "package",
+              "position": [
+                9,
+                14
+              ],
+              "open": true
+            },
+            "package_1": {
+              "type": "package",
+              "position": [
+                11,
+                8
+              ],
+              "open": false
+            }
+          },
+          "goal_success": false
+        }
+      },
+      {
+        "action": {
+          "name": "open"
+        },
+        "before": {
+          "agent_rc": [
+            11,
+            9
+          ],
+          "direction": 2,
+          "carrying": [],
+          "objects": {
+            "package_0": {
+              "type": "package",
+              "position": [
+                9,
+                14
+              ],
+              "open": true
+            },
+            "package_1": {
+              "type": "package",
+              "position": [
+                11,
+                8
+              ],
+              "open": false
+            }
+          },
+          "goal_success": false
+        },
+        "after": {
+          "agent_rc": [
+            11,
+            9
+          ],
+          "direction": 2,
+          "carrying": [],
+          "objects": {
+            "package_0": {
+              "type": "package",
+              "position": [
+                9,
+                14
+              ],
+              "open": true
+            },
+            "package_1": {
+              "type": "package",
+              "position": [
+                11,
+                8
+              ],
+              "open": true
+            }
+          },
+          "goal_success": true
+        }
+      }
+    ],
+    "frames": [
+      {
+        "sha256": "00fb6e237ad83b710129458e2e0f9e875c2463f31911b541633358bf89262663"
+      },
+      {
+        "sha256": "339e43dcc7791f85e4c5326db8f92f5088540585bed1edfb9be6df7afe78e57a"
+      },
+      {
+        "sha256": "977578831245f98d5604f6d4ae17e2f5330dd36986badbc559cf4a947a21eb06"
+      },
+      {
+        "sha256": "1d7bd1ab6eeed1d00f1214de2a488bcbc43367ce107d7c019c0a334166eb054f"
+      },
+      {
+        "sha256": "5ff8c54ccece3801ccccab5096ff48d7002ce79c3820d21d984bcbf9ffac507a"
+      },
+      {
+        "sha256": "01ffcac7ce6843dbdff322174178a8f32c697a8f07c086904a166d5ed7c4e222"
+      },
+      {
+        "sha256": "422d418e982285fdcb3df8d52668a4364e7c6a5a9f53134f61e53e25772f75c4"
+      },
+      {
+        "sha256": "422d418e982285fdcb3df8d52668a4364e7c6a5a9f53134f61e53e25772f75c4"
+      },
+      {
+        "sha256": "b5c67aabf6733a8c397f07f9309ca7ceed8809ad34343aa09f65e174934bb881"
+      },
+      {
+        "sha256": "1571fe76ae29b48ff9795f45c9778115e9abd3d46996824df3c18c1da92f09f8"
+      },
+      {
+        "sha256": "e42a726de5f61b607825ae3e182ed8b685f1d9623f4235f36544c3f2e2a95574"
+      },
+      {
+        "sha256": "75ea930b96a590cec155c11178b2e837df8d17475a9388b1a3830dc56580fbef"
+      },
+      {
+        "sha256": "26421317bdf00fd9e3114f7dc5ccaa75de00927d531a7ce92a204e1d9e189244"
+      },
+      {
+        "sha256": "00fb6e237ad83b710129458e2e0f9e875c2463f31911b541633358bf89262663"
+      },
+      {
+        "sha256": "727007bf8ffb3995de18a6a92cbe2e7b5ee9f534fd30f493328ab5e40e044a37"
+      },
+      {
+        "sha256": "330619415909b0f6bd34a333db454792a69adf9f14214ff92cc4dead9b8fde88"
+      },
+      {
+        "sha256": "330619415909b0f6bd34a333db454792a69adf9f14214ff92cc4dead9b8fde88"
+      }
+    ]
+  },
+  "reset": {
+    "seed": 411251522,
+    "room_size": 16
+  },
+  "optimal_action_count": 12
+}

@@ -1,0 +1,155 @@
+{
+  "id": "jackal_2019-09-12-15-35-34_42_r01_1_0_2",
+  "scenario": "navigation",
+  "source": "ReCon",
+  "instruction": "Walk straight across the grassy yard between the white house on the left and the yellow house on the right. Continue forward until you reach the white pickup truck parked in the distance, then stop.",
+  "frames": [
+    "frames/0000.jpg",
+    "frames/0001.jpg",
+    "frames/0002.jpg",
+    "frames/0003.jpg",
+    "frames/0004.jpg",
+    "frames/0005.jpg",
+    "frames/0006.jpg",
+    "frames/0007.jpg",
+    "frames/0008.jpg",
+    "frames/0009.jpg",
+    "frames/0010.jpg",
+    "frames/0011.jpg",
+    "frames/0012.jpg"
+  ],
+  "transitions": [
+    {
+      "current_index": 0,
+      "next_index": 1,
+      "action": "Move forward 0.250 meters; shift left 0.033 meters; turn left 0.212 radians.",
+      "reasoning": {
+        "scene": "The view shows a grassy yard between a white house on the left and a yellow house on the right, with a white pickup truck parked in the distance.",
+        "progress": "This is the starting view; no prior movement is observed.",
+        "next_step": "Move forward 0.250 meters; shift left 0.033 meters; turn left 0.212 radians. This movement follows the instruction to continue forward until you reach the white pickup truck parked in the distance.",
+        "prediction": "The white buildings and parked truck shift noticeably toward the right edge of the frame, while the grassy foreground moves downward."
+      }
+    },
+    {
+      "current_index": 1,
+      "next_index": 2,
+      "action": "Move forward 0.264 meters; shift left 0.029 meters; turn left 0.223 radians.",
+      "reasoning": {
+        "scene": "The view shows a grassy yard between a white house on the left and a yellow house on the right, with a white pickup truck visible in the distance.",
+        "progress": "The view has shifted slightly, bringing the white house on the left closer to the center of the frame, indicating initial movement into the yard.",
+        "next_step": "Move forward 0.264 meters; shift left 0.029 meters; turn left 0.223 radians. This movement follows the instruction to continue forward until you reach the white pickup truck parked in the distance.",
+        "prediction": "The white building on the left and the truck in the distance shift noticeably toward the right edge of the frame."
+      }
+    },
+    {
+      "current_index": 2,
+      "next_index": 3,
+      "action": "Move forward 0.216 meters; shift left 0.013 meters; turn left 0.161 radians.",
+      "reasoning": {
+        "scene": "The view shows a grassy yard between a white house on the left and a yellow house on the right, with a white pickup truck parked in the distance.",
+        "progress": "The agent has moved forward across the grass, bringing the white house on the left closer to the center of the view.",
+        "next_step": "Move forward 0.216 meters; shift left 0.013 meters; turn left 0.161 radians. This movement follows the instruction to continue forward until you reach the white pickup truck parked in the distance.",
+        "prediction": "The white building and distant truck shift toward the right edge of the frame, while more of the grassy foreground appears on the left."
+      }
+    },
+    {
+      "current_index": 3,
+      "next_index": 4,
+      "action": "Move forward 0.224 meters; shift right 0.017 meters; turn left 0.009 radians.",
+      "reasoning": {
+        "scene": "The view shows a grassy yard between a white house on the left and a yellow house on the right, with a white pickup truck parked in the distance.",
+        "progress": "The agent has moved forward across the grass, bringing the white house on the left closer and the distant truck slightly nearer.",
+        "next_step": "Move forward 0.224 meters; shift right 0.017 meters; turn left 0.009 radians. This movement follows the instruction to continue forward until you reach the white pickup truck parked in the distance.",
+        "prediction": "The white building and grassy foreground shift slightly toward the left edge of the frame, while the distant truck and right-side structures move correspondingly leftward."
+      }
+    },
+    {
+      "current_index": 4,
+      "next_index": 5,
+      "action": "Move forward 0.222 meters; shift right 0.026 meters; turn right 0.092 radians.",
+      "reasoning": {
+        "scene": "The view shows a grassy yard between a white house on the left and a yellow house on the right. A white pickup truck is parked in the distance.",
+        "progress": "The agent has moved forward across the grass, bringing the white house on the left closer. The truck remains the distant target.",
+        "next_step": "Move forward 0.222 meters; shift right 0.026 meters; turn right 0.092 radians. This movement follows the instruction to continue forward until you reach the white pickup truck parked in the distance.",
+        "prediction": "The white building and distant vehicles shift toward the left edge of the frame, while more of the grassy area appears on the right."
+      }
+    },
+    {
+      "current_index": 5,
+      "next_index": 6,
+      "action": "Move forward 0.242 meters; shift right 0.014 meters; turn right 0.086 radians.",
+      "reasoning": {
+        "scene": "The view shows a grassy yard between a white house on the left and a yellow house on the right, with a white pickup truck parked in the distance.",
+        "progress": "The agent has moved forward across the grass, bringing the distant white pickup truck slightly closer while maintaining the path between the two houses.",
+        "next_step": "Move forward 0.242 meters; shift right 0.014 meters; turn right 0.086 radians. This movement follows the instruction to continue forward until you reach the white pickup truck parked in the distance.",
+        "prediction": "The white building and distant vehicles shift toward the left edge, while more of the grassy area appears on the right."
+      }
+    },
+    {
+      "current_index": 6,
+      "next_index": 7,
+      "action": "Move forward 0.251 meters; shift right 0.001 meters; turn right 0.047 radians.",
+      "reasoning": {
+        "scene": "The view shows a grassy yard between a white house on the left and a yellow house on the right, with a white pickup truck parked in the distance.",
+        "progress": "The view has shifted slightly, with landmarks moving screen-left, indicating forward progress across the grass toward the distant truck.",
+        "next_step": "Move forward 0.251 meters; shift right 0.001 meters; turn right 0.047 radians. This movement follows the instruction to continue forward until you reach the white pickup truck parked in the distance.",
+        "prediction": "The white building and grassy foreground shift slightly left and down, while the distant vehicles and right-side house remain largely stationary."
+      }
+    },
+    {
+      "current_index": 7,
+      "next_index": 8,
+      "action": "Move forward 0.264 meters; shift right 0.002 meters; turn right 0.033 radians.",
+      "reasoning": {
+        "scene": "The view shows a grassy yard between a white house on the left and a yellow house on the right, with a white pickup truck parked in the distance.",
+        "progress": "The view has shifted slightly, with landmarks moving screen-left and down, indicating the agent is advancing across the grass toward the distant truck.",
+        "next_step": "Move forward 0.264 meters; shift right 0.002 meters; turn right 0.033 radians. This movement follows the instruction to continue forward until you reach the white pickup truck parked in the distance.",
+        "prediction": "The white building on the left and the truck in the distance shift slightly upward and to the left within the frame."
+      }
+    },
+    {
+      "current_index": 8,
+      "next_index": 9,
+      "action": "Move forward 0.254 meters; shift right 0.014 meters; turn right 0.082 radians.",
+      "reasoning": {
+        "scene": "The view shows a grassy yard between a white house on the left and a yellow house on the right. A white pickup truck is parked in the distance.",
+        "progress": "The agent has moved forward through the grass, bringing the distant white pickup truck closer. The view remains centered between the two houses.",
+        "next_step": "Move forward 0.254 meters; shift right 0.014 meters; turn right 0.082 radians. This movement follows the instruction to continue forward until you reach the white pickup truck parked in the distance.",
+        "prediction": "The white building on the left and the house on the right shift slightly upward and to the left, while the grassy foreground appears to recede."
+      }
+    },
+    {
+      "current_index": 9,
+      "next_index": 10,
+      "action": "Move forward 0.247 meters; shift right 0.018 meters; turn right 0.118 radians.",
+      "reasoning": {
+        "scene": "The view shows a grassy yard between a white house on the left and a yellow house on the right, with a white pickup truck visible in the distance.",
+        "progress": "The agent has moved forward across the grass, bringing the distant white pickup truck slightly closer while maintaining the path between the two houses.",
+        "next_step": "Move forward 0.247 meters; shift right 0.018 meters; turn right 0.118 radians. This movement follows the instruction to continue forward until you reach the white pickup truck parked in the distance.",
+        "prediction": "The white building on the left shifts toward the right edge, while more of the grassy area appears on the left."
+      }
+    },
+    {
+      "current_index": 10,
+      "next_index": 11,
+      "action": "Move forward 0.249 meters; shift right 0.009 meters; turn right 0.092 radians.",
+      "reasoning": {
+        "scene": "The view shows a grassy yard between a white house on the left and a yellow house on the right. A white pickup truck is parked in the distance.",
+        "progress": "The agent has moved forward across the grass, bringing the distant white pickup truck closer. The view remains centered between the two houses.",
+        "next_step": "Move forward 0.249 meters; shift right 0.009 meters; turn right 0.092 radians. This movement follows the instruction to continue forward until you reach the white pickup truck parked in the distance.",
+        "prediction": "The white buildings and parked vehicles shift toward the left and upward edges of the frame, while the foreground grass appears slightly lower."
+      }
+    },
+    {
+      "current_index": 11,
+      "next_index": 12,
+      "action": "<|goal_reached|>",
+      "reasoning": {
+        "scene": "The white buildings and parked vehicles shift toward the left and upward edges of the frame, while the foreground grass appears slightly lower.",
+        "progress": "I have followed this route segment for 2.691 meters and reached its endpoint.",
+        "next_step": "End the route here without another movement.",
+        "prediction": "The camera stays in the same pose, so the scene remains unchanged."
+      }
+    }
+  ]
+}

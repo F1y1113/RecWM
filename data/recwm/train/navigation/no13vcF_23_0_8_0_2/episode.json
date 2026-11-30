@@ -1,0 +1,155 @@
+{
+  "id": "no13vcF_23_0_8_0_2",
+  "scenario": "navigation",
+  "source": "GoStanford",
+  "instruction": "Walk straight along the curved hallway, following the white wall on your right. Continue until the hallway straightens out near the brighter opening ahead, then stop.",
+  "frames": [
+    "frames/0000.jpg",
+    "frames/0001.jpg",
+    "frames/0002.jpg",
+    "frames/0003.jpg",
+    "frames/0004.jpg",
+    "frames/0005.jpg",
+    "frames/0006.jpg",
+    "frames/0007.jpg",
+    "frames/0008.jpg",
+    "frames/0009.jpg",
+    "frames/0010.jpg",
+    "frames/0011.jpg",
+    "frames/0012.jpg"
+  ],
+  "transitions": [
+    {
+      "current_index": 0,
+      "next_index": 1,
+      "action": "Move forward 0.165 meters; shift left 0.004 meters; turn left 0.051 radians.",
+      "reasoning": {
+        "scene": "The image shows a narrow indoor corridor with light-colored walls and a carpeted floor leading toward a brightly lit opening at the far end. A closed door is visible on the right wall, while the left side features structural columns and an indistinct object near the entrance area.",
+        "progress": "This is the first recorded observation available for the task, so earlier movement is unknown. The visible scene provides a starting reference for the instructed route, but it does not establish that any later waypoint has already been reached.",
+        "next_step": "Move forward 0.165 meters; shift left 0.004 meters; turn left 0.051 radians. Angle left while advancing on the instructed route along the white wall on your right.",
+        "prediction": "The camera rotation to the left contributes motion of stationary landmarks toward the right side of the image. The accompanying translation also introduces parallax and possible scale changes, so the combined screen displacement depends on scene depth and newly revealed content remains uncertain."
+      }
+    },
+    {
+      "current_index": 1,
+      "next_index": 2,
+      "action": "Move forward 0.167 meters; shift left 0.005 meters; turn left 0.066 radians.",
+      "reasoning": {
+        "scene": "The image shows a narrow indoor corridor with light-colored walls and a carpeted floor leading toward a brightly lit opening at the far end. A closed door is visible on the right wall, while the left side features an indistinct vertical object near the entrance area.",
+        "progress": "Since the preceding observation, the viewpoint moved forward 0.165 meters, shifted left 0.004 meters, turned left 0.051 radians. This describes progress already made; the current view does not by itself establish completion of the remaining instructed route.",
+        "next_step": "Move forward 0.167 meters; shift left 0.005 meters; turn left 0.066 radians. Angle left while advancing on the instructed route along the white wall on your right.",
+        "prediction": "The camera rotation to the left contributes motion of stationary landmarks toward the right side of the image. The accompanying translation also introduces parallax and possible scale changes, so the combined screen displacement depends on scene depth and newly revealed content remains uncertain."
+      }
+    },
+    {
+      "current_index": 2,
+      "next_index": 3,
+      "action": "Move forward 0.166 meters; shift left 0.008 meters; turn left 0.096 radians.",
+      "reasoning": {
+        "scene": "The image shows a narrow indoor corridor with white walls and a light-colored floor, leading toward a bright opening at the far end. A closed door is visible on the right wall, while the left side appears to have some indistinct objects or fixtures near the entrance area.",
+        "progress": "Since the preceding observation, the viewpoint moved forward 0.167 meters, shifted left 0.005 meters, turned left 0.066 radians. This describes progress already made; the current view does not by itself establish completion of the remaining instructed route.",
+        "next_step": "Move forward 0.166 meters; shift left 0.008 meters; turn left 0.096 radians. Angle left while advancing on the instructed route along the white wall on your right.",
+        "prediction": "The camera rotation to the left contributes motion of stationary landmarks toward the right side of the image. The accompanying translation also introduces parallax and possible scale changes, so the combined screen displacement depends on scene depth and newly revealed content remains uncertain."
+      }
+    },
+    {
+      "current_index": 3,
+      "next_index": 4,
+      "action": "Move forward 0.165 meters; shift left 0.006 meters; turn left 0.067 radians.",
+      "reasoning": {
+        "scene": "The image shows a curved white wall on the right side of a hallway, with a closed door visible along its length. At the far end, an open doorway leads to a brightly lit area where indistinct shapes and furniture are partially visible.",
+        "progress": "Since the preceding observation, the viewpoint moved forward 0.166 meters, shifted left 0.008 meters, turned left 0.096 radians. This describes progress already made; the current view does not by itself establish completion of the remaining instructed route.",
+        "next_step": "Move forward 0.165 meters; shift left 0.006 meters; turn left 0.067 radians. Angle left while advancing on the instructed route along the white wall on your right.",
+        "prediction": "The camera rotation to the left contributes motion of stationary landmarks toward the right side of the image. The accompanying translation also introduces parallax and possible scale changes, so the combined screen displacement depends on scene depth and newly revealed content remains uncertain."
+      }
+    },
+    {
+      "current_index": 4,
+      "next_index": 5,
+      "action": "Move forward 0.164 meters; shift left 0.011 meters; turn left 0.135 radians.",
+      "reasoning": {
+        "scene": "The image shows a narrow indoor corridor with light-colored walls and a carpeted floor leading toward a bright opening at the far end. A closed white door is visible on the right wall, while indistinct objects appear near the left side under dim lighting conditions.",
+        "progress": "Since the preceding observation, the viewpoint moved forward 0.165 meters, shifted left 0.006 meters, turned left 0.067 radians. This describes progress already made; the current view does not by itself establish completion of the remaining instructed route.",
+        "next_step": "Move forward 0.164 meters; shift left 0.011 meters; turn left 0.135 radians. Angle left while advancing on the instructed route along the white wall on your right.",
+        "prediction": "The camera rotation to the left contributes motion of stationary landmarks toward the right side of the image. The accompanying translation also introduces parallax and possible scale changes, so the combined screen displacement depends on scene depth and newly revealed content remains uncertain."
+      }
+    },
+    {
+      "current_index": 5,
+      "next_index": 6,
+      "action": "Move forward 0.164 meters; shift left 0.012 meters; turn left 0.145 radians.",
+      "reasoning": {
+        "scene": "The image shows an interior corridor with curved white walls and a carpeted floor leading toward a brightly lit opening at the far end. A large arched doorway is visible on the right wall, while indistinct objects appear near the left side of the passage.",
+        "progress": "Since the preceding observation, the viewpoint moved forward 0.164 meters, shifted left 0.011 meters, turned left 0.135 radians. This describes progress already made; the current view does not by itself establish completion of the remaining instructed route.",
+        "next_step": "Move forward 0.164 meters; shift left 0.012 meters; turn left 0.145 radians. Angle left while advancing on the instructed route along the white wall on your right.",
+        "prediction": "The camera rotation to the left contributes motion of stationary landmarks toward the right side of the image. The accompanying translation also introduces parallax and possible scale changes, so the combined screen displacement depends on scene depth and newly revealed content remains uncertain."
+      }
+    },
+    {
+      "current_index": 6,
+      "next_index": 7,
+      "action": "Move forward 0.165 meters; shift left 0.011 meters; turn left 0.137 radians.",
+      "reasoning": {
+        "scene": "The image shows a narrow indoor corridor with light-colored walls and a carpeted floor leading toward a brightly lit opening at the far end. A closed door is visible on the right wall, while stacked boxes or furniture appear along the left side near the entrance area.",
+        "progress": "Since the preceding observation, the viewpoint moved forward 0.164 meters, shifted left 0.012 meters, turned left 0.145 radians. This describes progress already made; the current view does not by itself establish completion of the remaining instructed route.",
+        "next_step": "Move forward 0.165 meters; shift left 0.011 meters; turn left 0.137 radians. Angle left while advancing on the instructed route along the white wall on your right.",
+        "prediction": "The camera rotation to the left contributes motion of stationary landmarks toward the right side of the image. The accompanying translation also introduces parallax and possible scale changes, so the combined screen displacement depends on scene depth and newly revealed content remains uncertain."
+      }
+    },
+    {
+      "current_index": 7,
+      "next_index": 8,
+      "action": "Move forward 0.164 meters; shift left 0.012 meters; turn left 0.145 radians.",
+      "reasoning": {
+        "scene": "The image shows a narrow indoor corridor with light-colored walls and a carpeted floor leading toward a brightly lit area at the far end. A closed door is visible on the right wall, while an object resembling stacked boxes or furniture stands near the left side before the bright opening.",
+        "progress": "Since the preceding observation, the viewpoint moved forward 0.165 meters, shifted left 0.011 meters, turned left 0.137 radians. This describes progress already made; the current view does not by itself establish completion of the remaining instructed route.",
+        "next_step": "Move forward 0.164 meters; shift left 0.012 meters; turn left 0.145 radians. Angle left while advancing on the instructed route along the white wall on your right.",
+        "prediction": "The camera rotation to the left contributes motion of stationary landmarks toward the right side of the image. The accompanying translation also introduces parallax and possible scale changes, so the combined screen displacement depends on scene depth and newly revealed content remains uncertain."
+      }
+    },
+    {
+      "current_index": 8,
+      "next_index": 9,
+      "action": "Move forward 0.162 meters; shift left 0.018 meters; turn left 0.216 radians.",
+      "reasoning": {
+        "scene": "The image shows an indoor hallway with light-colored walls and a carpeted floor leading toward a brightly lit area at the far end. On the left side, there are wooden cabinets or lockers, while the right wall appears plain with no visible features except for some shadows and reflections.",
+        "progress": "Since the preceding observation, the viewpoint moved forward 0.164 meters, shifted left 0.012 meters, turned left 0.145 radians. This describes progress already made; the current view does not by itself establish completion of the remaining instructed route.",
+        "next_step": "Move forward 0.162 meters; shift left 0.018 meters; turn left 0.216 radians. Angle left while advancing on the instructed route along the white wall on your right.",
+        "prediction": "The camera rotation to the left contributes motion of stationary landmarks toward the right side of the image. The accompanying translation also introduces parallax and possible scale changes, so the combined screen displacement depends on scene depth and newly revealed content remains uncertain."
+      }
+    },
+    {
+      "current_index": 9,
+      "next_index": 10,
+      "action": "Move forward 0.162 meters; shift left 0.016 meters; turn left 0.198 radians.",
+      "reasoning": {
+        "scene": "The image shows an indoor corridor with light-colored walls and a carpeted floor leading toward a brightly lit area at the far end. A wooden shelving unit is visible on the left side, while the right wall appears plain; the intense brightness ahead may be from an open doorway or window, though its exact nature is unclear due to glare.",
+        "progress": "Since the preceding observation, the viewpoint moved forward 0.162 meters, shifted left 0.018 meters, turned left 0.216 radians. This describes progress already made; the current view does not by itself establish completion of the remaining instructed route.",
+        "next_step": "Move forward 0.162 meters; shift left 0.016 meters; turn left 0.198 radians. Angle left while advancing on the instructed route along the white wall on your right.",
+        "prediction": "The camera rotation to the left contributes motion of stationary landmarks toward the right side of the image. The accompanying translation also introduces parallax and possible scale changes, so the combined screen displacement depends on scene depth and newly revealed content remains uncertain."
+      }
+    },
+    {
+      "current_index": 10,
+      "next_index": 11,
+      "action": "Move forward 0.167 meters; shift left 0.002 meters; turn left 0.019 radians.",
+      "reasoning": {
+        "scene": "The image shows an indoor corridor with white walls and a carpeted floor leading toward a brightly lit area at the far end. A wooden structure, possibly a reception desk or partition, is visible on the left side near the entrance to the brighter space.",
+        "progress": "Since the preceding observation, the viewpoint moved forward 0.162 meters, shifted left 0.016 meters, turned left 0.198 radians. This describes progress already made; the current view does not by itself establish completion of the remaining instructed route.",
+        "next_step": "Move forward 0.167 meters; shift left 0.002 meters; turn left 0.019 radians. Continue forward on the instructed route along the white wall on your right.",
+        "prediction": "The camera rotation to the left contributes motion of stationary landmarks toward the right side of the image. The accompanying translation also introduces parallax and possible scale changes, so the combined screen displacement depends on scene depth and newly revealed content remains uncertain."
+      }
+    },
+    {
+      "current_index": 11,
+      "next_index": 12,
+      "action": "<|goal_reached|>",
+      "reasoning": {
+        "scene": "The carpeted hall opens into a brighter area. A wall fixture and wooden shelving are on the left.",
+        "progress": "I have followed this route segment for 1.816 meters and reached its endpoint.",
+        "next_step": "End the route here without another movement.",
+        "prediction": "The camera stays in the same pose, so the scene remains unchanged."
+      }
+    }
+  ]
+}

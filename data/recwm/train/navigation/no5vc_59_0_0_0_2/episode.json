@@ -1,0 +1,143 @@
+{
+  "id": "no5vc_59_0_0_0_2",
+  "scenario": "navigation",
+  "source": "GoStanford",
+  "instruction": "Move forward along the white wall towards the brown door. Once you reach the door, turn left and stop near the wall.",
+  "frames": [
+    "frames/0000.jpg",
+    "frames/0001.jpg",
+    "frames/0002.jpg",
+    "frames/0003.jpg",
+    "frames/0004.jpg",
+    "frames/0005.jpg",
+    "frames/0006.jpg",
+    "frames/0007.jpg",
+    "frames/0008.jpg",
+    "frames/0009.jpg",
+    "frames/0010.jpg",
+    "frames/0011.jpg"
+  ],
+  "transitions": [
+    {
+      "current_index": 0,
+      "next_index": 1,
+      "action": "Move forward 0.018 meters; shift left 0.001 meters; turn left 0.086 radians.",
+      "reasoning": {
+        "scene": "A closed wooden door with a metallic handle is centered between two light-colored walls in a narrow indoor space. The floor appears dark, and some indistinct objects or markings are visible on the wall to the left of the door.",
+        "progress": "This is the first recorded observation available for the task, so earlier movement is unknown. The visible scene provides a starting reference for the instructed route, but it does not establish that any later waypoint has already been reached.",
+        "next_step": "Move forward 0.018 meters; shift left 0.001 meters; turn left 0.086 radians. Angle left while advancing on the instructed route along the white wall towards the brown door.",
+        "prediction": "The camera rotation to the left contributes motion of stationary landmarks toward the right side of the image. The accompanying translation also introduces parallax and possible scale changes, so the combined screen displacement depends on scene depth and newly revealed content remains uncertain."
+      }
+    },
+    {
+      "current_index": 1,
+      "next_index": 2,
+      "action": "Move forward 0.062 meters; shift left 0.005 meters; turn left 0.161 radians.",
+      "reasoning": {
+        "scene": "The image shows a narrow indoor space with white walls and a dark floor, leading to a closed wooden door at the end. A small metallic fixture is visible on the left wall near the door, while the right side remains plain and unadorned.",
+        "progress": "Since the preceding observation, the viewpoint moved forward 0.018 meters, shifted left 0.001 meters, turned left 0.086 radians. This describes progress already made; the current view does not by itself establish completion of the remaining instructed route.",
+        "next_step": "Move forward 0.062 meters; shift left 0.005 meters; turn left 0.161 radians. Angle left while advancing on the instructed route along the white wall towards the brown door.",
+        "prediction": "The camera rotation to the left contributes motion of stationary landmarks toward the right side of the image. The accompanying translation also introduces parallax and possible scale changes, so the combined screen displacement depends on scene depth and newly revealed content remains uncertain."
+      }
+    },
+    {
+      "current_index": 2,
+      "next_index": 3,
+      "action": "Move forward 0.130 meters; do not shift sideways; turn right 0.001 radians.",
+      "reasoning": {
+        "scene": "The image shows a narrow indoor space with white walls on both sides and a closed wooden door at the end. A dark floor runs along the bottom, and a small metallic handle is visible on the door; no other landmarks or open spaces are clearly identifiable.",
+        "progress": "Since the preceding observation, the viewpoint moved forward 0.062 meters, shifted left 0.005 meters, turned left 0.161 radians. This describes progress already made; the current view does not by itself establish completion of the remaining instructed route.",
+        "next_step": "Move forward 0.130 meters; do not shift sideways; turn right 0.001 radians. Continue forward on the instructed route along the white wall towards the brown door.",
+        "prediction": "The camera rotation to the right contributes motion of stationary landmarks toward the left side of the image. The accompanying translation also introduces parallax and possible scale changes, so the combined screen displacement depends on scene depth and newly revealed content remains uncertain."
+      }
+    },
+    {
+      "current_index": 3,
+      "next_index": 4,
+      "action": "Move forward 0.130 meters; do not shift sideways; turn right 0.005 radians.",
+      "reasoning": {
+        "scene": "The image shows a closed wooden door centered between two light-colored walls, with a small green sign mounted on the left wall above a dark baseboard. The floor is dark and indistinct, and no other objects or openings are clearly visible in the confined space.",
+        "progress": "Since the preceding observation, the viewpoint moved forward 0.130 meters, turned right 0.001 radians. This describes progress already made; the current view does not by itself establish completion of the remaining instructed route.",
+        "next_step": "Move forward 0.130 meters; do not shift sideways; turn right 0.005 radians. Continue forward on the instructed route along the white wall towards the brown door.",
+        "prediction": "The camera rotation to the right contributes motion of stationary landmarks toward the left side of the image. The accompanying translation also introduces parallax and possible scale changes, so the combined screen displacement depends on scene depth and newly revealed content remains uncertain."
+      }
+    },
+    {
+      "current_index": 4,
+      "next_index": 5,
+      "action": "Move forward 0.075 meters; shift left 0.004 meters; turn left 0.107 radians.",
+      "reasoning": {
+        "scene": "The image shows a closed wooden door with a metallic handle, set within a white wall that has a small rectangular fixture above it. The floor appears dark and textured, possibly carpeted, while the lighting creates a bright patch on the left side of the wall.",
+        "progress": "Since the preceding observation, the viewpoint moved forward 0.130 meters, turned right 0.005 radians. This describes progress already made; the current view does not by itself establish completion of the remaining instructed route.",
+        "next_step": "Move forward 0.075 meters; shift left 0.004 meters; turn left 0.107 radians. Angle left while advancing on the instructed route along the white wall towards the brown door.",
+        "prediction": "The camera rotation to the left contributes motion of stationary landmarks toward the right side of the image. The accompanying translation also introduces parallax and possible scale changes, so the combined screen displacement depends on scene depth and newly revealed content remains uncertain."
+      }
+    },
+    {
+      "current_index": 5,
+      "next_index": 6,
+      "action": "Move forward 0.055 meters; shift left 0.012 meters; turn left 0.424 radians.",
+      "reasoning": {
+        "scene": "The image shows a corner where a white wall meets a brown door, with a small sign visible on the wall. The floor appears dark, and there is an indistinct object near the base of the wall.",
+        "progress": "Since the preceding observation, the viewpoint moved forward 0.075 meters, shifted left 0.004 meters, turned left 0.107 radians. This describes progress already made; the current view does not by itself establish completion of the remaining instructed route.",
+        "next_step": "Move forward 0.055 meters; shift left 0.012 meters; turn left 0.424 radians. Angle left while advancing on the instructed route along the white wall towards the brown door.",
+        "prediction": "The camera rotation to the left contributes motion of stationary landmarks toward the right side of the image. The accompanying translation also introduces parallax and possible scale changes, so the combined screen displacement depends on scene depth and newly revealed content remains uncertain."
+      }
+    },
+    {
+      "current_index": 6,
+      "next_index": 7,
+      "action": "Move forward 0.068 meters; shift left 0.013 meters; turn left 0.371 radians.",
+      "reasoning": {
+        "scene": "The image shows a corner where a light-colored wall meets a darker, possibly wooden surface. A small, indistinct object is mounted on the lighter wall near the top, and the bottom of the frame reveals a dark, textured area that could be flooring or another surface.",
+        "progress": "Since the preceding observation, the viewpoint moved forward 0.055 meters, shifted left 0.012 meters, turned left 0.424 radians. This describes progress already made; the current view does not by itself establish completion of the remaining instructed route.",
+        "next_step": "Move forward 0.068 meters; shift left 0.013 meters; turn left 0.371 radians. Angle left while advancing on the instructed route along the white wall towards the brown door.",
+        "prediction": "The camera rotation to the left contributes motion of stationary landmarks toward the right side of the image. The accompanying translation also introduces parallax and possible scale changes, so the combined screen displacement depends on scene depth and newly revealed content remains uncertain."
+      }
+    },
+    {
+      "current_index": 7,
+      "next_index": 8,
+      "action": "Move forward 0.080 meters; shift left 0.016 meters; turn left 0.385 radians.",
+      "reasoning": {
+        "scene": "The image shows a corner where a light-colored wall meets a darker wooden door, with a visible doorknob on the right side. The floor appears dark, possibly carpeted, and there is a small, indistinct object or mark near the top of the wall.",
+        "progress": "Since the preceding observation, the viewpoint moved forward 0.068 meters, shifted left 0.013 meters, turned left 0.371 radians. This describes progress already made; the current view does not by itself establish completion of the remaining instructed route.",
+        "next_step": "Move forward 0.080 meters; shift left 0.016 meters; turn left 0.385 radians. Angle left while advancing on the instructed route along the white wall towards the brown door.",
+        "prediction": "The camera rotation to the left contributes motion of stationary landmarks toward the right side of the image. The accompanying translation also introduces parallax and possible scale changes, so the combined screen displacement depends on scene depth and newly revealed content remains uncertain."
+      }
+    },
+    {
+      "current_index": 8,
+      "next_index": 9,
+      "action": "Move forward 0.084 meters; shift left 0.015 meters; turn left 0.362 radians.",
+      "reasoning": {
+        "scene": "The image shows a close-up view of a white wall meeting a brown door, with a dark baseboard running along the bottom edge. A metallic handle is visible on the door, and there is an indistinct object mounted high on the wall near the corner.",
+        "progress": "Since the preceding observation, the viewpoint moved forward 0.080 meters, shifted left 0.016 meters, turned left 0.385 radians. This describes progress already made; the current view does not by itself establish completion of the remaining instructed route.",
+        "next_step": "Move forward 0.084 meters; shift left 0.015 meters; turn left 0.362 radians. Angle left while advancing on the instructed route along the white wall towards the brown door.",
+        "prediction": "The camera rotation to the left contributes motion of stationary landmarks toward the right side of the image. The accompanying translation also introduces parallax and possible scale changes, so the combined screen displacement depends on scene depth and newly revealed content remains uncertain."
+      }
+    },
+    {
+      "current_index": 9,
+      "next_index": 10,
+      "action": "Move forward 0.066 meters; shift left 0.011 meters; turn left 0.339 radians.",
+      "reasoning": {
+        "scene": "The image displays a close-up view of a smooth, light-colored curved surface that dominates the frame. A dark horizontal band runs along the bottom edge, while a small metallic fixture is visible on the right side against a brown background.",
+        "progress": "Since the preceding observation, the viewpoint moved forward 0.084 meters, shifted left 0.015 meters, turned left 0.362 radians. This describes progress already made; the current view does not by itself establish completion of the remaining instructed route.",
+        "next_step": "Move forward 0.066 meters; shift left 0.011 meters; turn left 0.339 radians. Angle left while advancing on the instructed route along the white wall towards the brown door.",
+        "prediction": "The camera rotation to the left contributes motion of stationary landmarks toward the right side of the image. The accompanying translation also introduces parallax and possible scale changes, so the combined screen displacement depends on scene depth and newly revealed content remains uncertain."
+      }
+    },
+    {
+      "current_index": 10,
+      "next_index": 11,
+      "action": "<|goal_reached|>",
+      "reasoning": {
+        "scene": "A pale wall and its dark baseboard are immediately in front of the camera.",
+        "progress": "I have followed this route segment for 0.775 meters and reached its endpoint.",
+        "next_step": "End the route here without another movement.",
+        "prediction": "The camera stays in the same pose, so the scene remains unchanged."
+      }
+    }
+  ]
+}

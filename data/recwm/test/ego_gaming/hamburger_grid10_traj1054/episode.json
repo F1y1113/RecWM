@@ -1,0 +1,287 @@
+{
+  "id": "hamburger_grid10_traj1054",
+  "scenario": "ego_gaming",
+  "source": "minibehavior_hamburger",
+  "instruction": "Put the leftover hamburger in the ashcan. Leave every plate on the countertop and finish when all the food is inside the ashcan.",
+  "frames": [
+    "frames/0000.png",
+    "frames/0001.png",
+    "frames/0002.png",
+    "frames/0003.png",
+    "frames/0004.png",
+    "frames/0005.png",
+    "frames/0006.png",
+    "frames/0007.png",
+    "frames/0008.png",
+    "frames/0009.png",
+    "frames/0010.png",
+    "frames/0011.png",
+    "frames/0012.png",
+    "frames/0013.png",
+    "frames/0014.png",
+    "frames/0015.png",
+    "frames/0016.png",
+    "frames/0017.png",
+    "frames/0018.png",
+    "frames/0019.png",
+    "frames/0020.png",
+    "frames/0021.png",
+    "frames/0022.png",
+    "frames/0023.png"
+  ],
+  "transitions": [
+    {
+      "current_index": 0,
+      "next_index": 1,
+      "action": "<|turn_right|>",
+      "reasoning": {
+        "scene": "The red triangle is at row 2, column 4, facing down. A hamburger on a plate is visible at row 7, column 3. A plate is visible at row 7, column 3. The highlighted part of the countertop spans row 6, column 3 to row 7, column 5.",
+        "progress": "I have deposited 0 of 1 hamburger. My hands are empty. The plates have stayed on the countertop.",
+        "next_step": "Turn right in place to face left for the next part of the route to a hamburger.",
+        "prediction": "The triangle will stay at row 2, column 4 and point left. The objects remain in their cells. The highlighted area rotates right with the agent."
+      }
+    },
+    {
+      "current_index": 1,
+      "next_index": 2,
+      "action": "<|forward|>",
+      "reasoning": {
+        "scene": "The red triangle is at row 2, column 4, facing left. No task object is visible in the highlighted area.",
+        "progress": "I have deposited 0 of 1 hamburger. My hands are empty. The plates have stayed on the countertop. I last saw a hamburger at row 7, column 3.",
+        "next_step": "Move forward one cell to row 2, column 3 along the route to a hamburger.",
+        "prediction": "The triangle will move one cell left to row 2, column 3 and keep its heading. The highlighted area moves forward with the agent."
+      }
+    },
+    {
+      "current_index": 2,
+      "next_index": 3,
+      "action": "<|forward|>",
+      "reasoning": {
+        "scene": "The red triangle is at row 2, column 3, facing left. No task object is visible in the highlighted area.",
+        "progress": "I have deposited 0 of 1 hamburger. My hands are empty. The plates have stayed on the countertop. I last saw a hamburger at row 7, column 3.",
+        "next_step": "Move forward one cell to row 2, column 2 along the route to a hamburger.",
+        "prediction": "The triangle will move one cell left to row 2, column 2 and keep its heading. The highlighted area moves forward with the agent."
+      }
+    },
+    {
+      "current_index": 3,
+      "next_index": 4,
+      "action": "<|turn_left|>",
+      "reasoning": {
+        "scene": "The red triangle is at row 2, column 2, facing left. No task object is visible in the highlighted area.",
+        "progress": "I have deposited 0 of 1 hamburger. My hands are empty. The plates have stayed on the countertop. I last saw a hamburger at row 7, column 3.",
+        "next_step": "Turn left in place to face down for the next part of the route to a hamburger.",
+        "prediction": "The triangle will stay at row 2, column 2 and point down. The objects remain in their cells. The highlighted area rotates left with the agent."
+      }
+    },
+    {
+      "current_index": 4,
+      "next_index": 5,
+      "action": "<|forward|>",
+      "reasoning": {
+        "scene": "The red triangle is at row 2, column 2, facing down. A hamburger on a plate is visible at row 7, column 3. A plate is visible at row 7, column 3. The highlighted part of the countertop spans row 6, column 3 to row 7, column 5.",
+        "progress": "I have deposited 0 of 1 hamburger. My hands are empty. The plates have stayed on the countertop.",
+        "next_step": "Move forward one cell to row 3, column 2 along the route to a hamburger.",
+        "prediction": "The triangle will move one cell down to row 3, column 2 and keep its heading. The highlighted area moves forward with the agent."
+      }
+    },
+    {
+      "current_index": 5,
+      "next_index": 6,
+      "action": "<|forward|>",
+      "reasoning": {
+        "scene": "The red triangle is at row 3, column 2, facing down. A hamburger on a plate is visible at row 7, column 3. A plate is visible at row 7, column 3. The highlighted part of the countertop spans row 6, column 3 to row 7, column 5.",
+        "progress": "I have deposited 0 of 1 hamburger. My hands are empty. The plates have stayed on the countertop.",
+        "next_step": "Move forward one cell to row 4, column 2 along the route to a hamburger.",
+        "prediction": "The triangle will move one cell down to row 4, column 2 and keep its heading. The highlighted area moves forward with the agent."
+      }
+    },
+    {
+      "current_index": 6,
+      "next_index": 7,
+      "action": "<|forward|>",
+      "reasoning": {
+        "scene": "The red triangle is at row 4, column 2, facing down. A hamburger on a plate is visible at row 7, column 3. A plate is visible at row 7, column 3. The highlighted part of the countertop spans row 6, column 3 to row 7, column 5.",
+        "progress": "I have deposited 0 of 1 hamburger. My hands are empty. The plates have stayed on the countertop.",
+        "next_step": "Move forward one cell to row 5, column 2 along the route to a hamburger.",
+        "prediction": "The triangle will move one cell down to row 5, column 2 and keep its heading. The highlighted area moves forward with the agent."
+      }
+    },
+    {
+      "current_index": 7,
+      "next_index": 8,
+      "action": "<|forward|>",
+      "reasoning": {
+        "scene": "The red triangle is at row 5, column 2, facing down. A hamburger on a plate is visible at row 7, column 3. A plate is visible at row 7, column 3. The highlighted part of the countertop spans row 6, column 3 to row 7, column 5.",
+        "progress": "I have deposited 0 of 1 hamburger. My hands are empty. The plates have stayed on the countertop.",
+        "next_step": "Move forward one cell to row 6, column 2 along the route to a hamburger.",
+        "prediction": "The triangle will move one cell down to row 6, column 2 and keep its heading. The highlighted area moves forward with the agent."
+      }
+    },
+    {
+      "current_index": 8,
+      "next_index": 9,
+      "action": "<|forward|>",
+      "reasoning": {
+        "scene": "The red triangle is at row 6, column 2, facing down. A hamburger on a plate is visible at row 7, column 3. A plate is visible at row 7, column 3. The highlighted part of the countertop spans row 6, column 3 to row 7, column 5.",
+        "progress": "I have deposited 0 of 1 hamburger. My hands are empty. The plates have stayed on the countertop.",
+        "next_step": "Move forward one cell to row 7, column 2 along the route to a hamburger.",
+        "prediction": "The triangle will move one cell down to row 7, column 2 and keep its heading. The highlighted area moves forward with the agent."
+      }
+    },
+    {
+      "current_index": 9,
+      "next_index": 10,
+      "action": "<|turn_left|>",
+      "reasoning": {
+        "scene": "The red triangle is at row 7, column 2, facing down. A hamburger on a plate is visible at row 7, column 3. A plate is visible at row 7, column 3. The highlighted part of the countertop spans row 7, column 3 to row 7, column 5.",
+        "progress": "I have deposited 0 of 1 hamburger. My hands are empty. The plates have stayed on the countertop.",
+        "next_step": "Turn left in place to face right for the next part of the route to a hamburger.",
+        "prediction": "The triangle will stay at row 7, column 2 and point right. The objects remain in their cells. The highlighted area rotates left with the agent."
+      }
+    },
+    {
+      "current_index": 10,
+      "next_index": 11,
+      "action": "<|pickup_2|>",
+      "reasoning": {
+        "scene": "The red triangle is at row 7, column 2, facing right. An ashcan is visible at row 4, column 8. A hamburger on a plate is visible at row 7, column 3. A plate is visible at row 7, column 3. The highlighted part of the countertop spans row 6, column 3 to row 7, column 5.",
+        "progress": "I have deposited 0 of 1 hamburger. My hands are empty. The plates have stayed on the countertop.",
+        "next_step": "Pick up the hamburger on layer 2 directly ahead, leaving its plate on the countertop.",
+        "prediction": "The hamburger will leave its plate and enter my hand. The plate and the triangle stay in place."
+      }
+    },
+    {
+      "current_index": 11,
+      "next_index": 12,
+      "action": "<|turn_left|>",
+      "reasoning": {
+        "scene": "The red triangle is at row 7, column 2, facing right. An ashcan is visible at row 4, column 8. A plate is visible at row 7, column 3. The highlighted part of the countertop spans row 6, column 3 to row 7, column 5.",
+        "progress": "I have deposited 0 of 1 hamburger. I am carrying one hamburger. The plates have stayed on the countertop.",
+        "next_step": "Turn left in place to face up for the next part of the route to the ashcan.",
+        "prediction": "The triangle will stay at row 7, column 2 and point up. The objects remain in their cells. The highlighted area rotates left with the agent."
+      }
+    },
+    {
+      "current_index": 12,
+      "next_index": 13,
+      "action": "<|forward|>",
+      "reasoning": {
+        "scene": "The red triangle is at row 7, column 2, facing up. A plate is visible at row 7, column 3. The highlighted part of the countertop spans row 6, column 3 to row 7, column 5.",
+        "progress": "I have deposited 0 of 1 hamburger. I am carrying one hamburger. The plates have stayed on the countertop. I last saw the ashcan at row 4, column 8.",
+        "next_step": "Move forward one cell to row 6, column 2 along the route to the ashcan.",
+        "prediction": "The triangle will move one cell up to row 6, column 2 and keep its heading. The highlighted area moves forward with the agent."
+      }
+    },
+    {
+      "current_index": 13,
+      "next_index": 14,
+      "action": "<|forward|>",
+      "reasoning": {
+        "scene": "The red triangle is at row 6, column 2, facing up. The highlighted part of the countertop spans row 6, column 3 to row 6, column 5.",
+        "progress": "I have deposited 0 of 1 hamburger. I am carrying one hamburger. The plates have stayed on the countertop. I last saw the ashcan at row 4, column 8.",
+        "next_step": "Move forward one cell to row 5, column 2 along the route to the ashcan.",
+        "prediction": "The triangle will move one cell up to row 5, column 2 and keep its heading. The highlighted area moves forward with the agent."
+      }
+    },
+    {
+      "current_index": 14,
+      "next_index": 15,
+      "action": "<|forward|>",
+      "reasoning": {
+        "scene": "The red triangle is at row 5, column 2, facing up. No task object is visible in the highlighted area.",
+        "progress": "I have deposited 0 of 1 hamburger. I am carrying one hamburger. The plates have stayed on the countertop. I last saw the ashcan at row 4, column 8.",
+        "next_step": "Move forward one cell to row 4, column 2 along the route to the ashcan.",
+        "prediction": "The triangle will move one cell up to row 4, column 2 and keep its heading. The highlighted area moves forward with the agent."
+      }
+    },
+    {
+      "current_index": 15,
+      "next_index": 16,
+      "action": "<|turn_right|>",
+      "reasoning": {
+        "scene": "The red triangle is at row 4, column 2, facing up. No task object is visible in the highlighted area.",
+        "progress": "I have deposited 0 of 1 hamburger. I am carrying one hamburger. The plates have stayed on the countertop.",
+        "next_step": "Turn right in place to face right for the next part of the route to the ashcan.",
+        "prediction": "The triangle will stay at row 4, column 2 and point right. The objects remain in their cells. The highlighted area rotates right with the agent."
+      }
+    },
+    {
+      "current_index": 16,
+      "next_index": 17,
+      "action": "<|forward|>",
+      "reasoning": {
+        "scene": "The red triangle is at row 4, column 2, facing right. An ashcan is visible at row 4, column 8. A plate is visible at row 7, column 3. The highlighted part of the countertop spans row 6, column 3 to row 7, column 5.",
+        "progress": "I have deposited 0 of 1 hamburger. I am carrying one hamburger. The plates have stayed on the countertop.",
+        "next_step": "Move forward one cell to row 4, column 3 along the route to the ashcan.",
+        "prediction": "The triangle will move one cell right to row 4, column 3 and keep its heading. The highlighted area moves forward with the agent."
+      }
+    },
+    {
+      "current_index": 17,
+      "next_index": 18,
+      "action": "<|forward|>",
+      "reasoning": {
+        "scene": "The red triangle is at row 4, column 3, facing right. An ashcan is visible at row 4, column 8. A plate is visible at row 7, column 3. The highlighted part of the countertop spans row 6, column 3 to row 7, column 5.",
+        "progress": "I have deposited 0 of 1 hamburger. I am carrying one hamburger. The plates have stayed on the countertop.",
+        "next_step": "Move forward one cell to row 4, column 4 along the route to the ashcan.",
+        "prediction": "The triangle will move one cell right to row 4, column 4 and keep its heading. The highlighted area moves forward with the agent."
+      }
+    },
+    {
+      "current_index": 18,
+      "next_index": 19,
+      "action": "<|forward|>",
+      "reasoning": {
+        "scene": "The red triangle is at row 4, column 4, facing right. An ashcan is visible at row 4, column 8. The highlighted part of the countertop spans row 6, column 4 to row 7, column 5.",
+        "progress": "I have deposited 0 of 1 hamburger. I am carrying one hamburger. The plates have stayed on the countertop.",
+        "next_step": "Move forward one cell to row 4, column 5 along the route to the ashcan.",
+        "prediction": "The triangle will move one cell right to row 4, column 5 and keep its heading. The highlighted area moves forward with the agent."
+      }
+    },
+    {
+      "current_index": 19,
+      "next_index": 20,
+      "action": "<|forward|>",
+      "reasoning": {
+        "scene": "The red triangle is at row 4, column 5, facing right. An ashcan is visible at row 4, column 8. The highlighted part of the countertop spans row 6, column 5 to row 7, column 5.",
+        "progress": "I have deposited 0 of 1 hamburger. I am carrying one hamburger. The plates have stayed on the countertop.",
+        "next_step": "Move forward one cell to row 4, column 6 along the route to the ashcan.",
+        "prediction": "The triangle will move one cell right to row 4, column 6 and keep its heading. The highlighted area moves forward with the agent."
+      }
+    },
+    {
+      "current_index": 20,
+      "next_index": 21,
+      "action": "<|forward|>",
+      "reasoning": {
+        "scene": "The red triangle is at row 4, column 6, facing right. An ashcan is visible at row 4, column 8.",
+        "progress": "I have deposited 0 of 1 hamburger. I am carrying one hamburger. The plates have stayed on the countertop.",
+        "next_step": "Move forward one cell to row 4, column 7 along the route to the ashcan.",
+        "prediction": "The triangle will move one cell right to row 4, column 7 and keep its heading. The highlighted area moves forward with the agent."
+      }
+    },
+    {
+      "current_index": 21,
+      "next_index": 22,
+      "action": "<|drop_in|>",
+      "reasoning": {
+        "scene": "The red triangle is at row 4, column 7, facing right. An ashcan is visible at row 4, column 8.",
+        "progress": "I have deposited 0 of 1 hamburger. I am carrying one hamburger. The plates have stayed on the countertop.",
+        "next_step": "Put the hamburger I am carrying into the ashcan directly ahead.",
+        "prediction": "The hamburger will be inside the ashcan and my hands will be empty. The triangle stays in the same cell."
+      }
+    },
+    {
+      "current_index": 22,
+      "next_index": 23,
+      "action": "<|goal_reached|>",
+      "reasoning": {
+        "scene": "The red triangle is at row 4, column 7, facing right. An ashcan is visible at row 4, column 8.",
+        "progress": "I have deposited 1 of 1 hamburger. My hands are empty. The plates have stayed on the countertop.",
+        "next_step": "Finish with every hamburger in the ashcan and the plates on the countertop.",
+        "prediction": "The final observation repeats with the triangle and the surrounding objects in place."
+      }
+    }
+  ]
+}
