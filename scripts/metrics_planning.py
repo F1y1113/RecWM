@@ -4,12 +4,15 @@ from __future__ import annotations
 
 import json
 import math
+import os
 import random
 import re
+import sys
 from collections import deque
 from dataclasses import dataclass
 from hashlib import sha256
 from importlib import import_module
+from importlib.util import find_spec
 from pathlib import Path
 
 from PIL import Image, ImageChops
@@ -491,16 +494,50 @@ def recorded_minibehavior(ep, start, records, trace):
     return success, executed
 
 
-def native_minibehavior(ep, records, reset):
-    import numpy as np
-
-    family, view = ep.task.split("_")
+def minibehavior_factory(family, reset):
     module, name = {
         "printer": ("installing_a_printer", "InstallingAPrinterEnv"),
         "packages": ("opening_packages", "OpeningPackagesEnv"),
         "hamburger": ("throwing_away_leftovers", "ThrowingAwayLeftoversEnv"),
     }[family]
-    factory = getattr(import_module("mini_behavior.envs." + module), name)
+    spec = find_spec("mini_behavior")
+    if spec is None:
+        raise ImportError("Mini-BEHAVIOR is required for simulator replay")
+    root = str(Path(spec.origin).resolve().parents[1])
+    previous = Path.cwd()
+    sys.path.insert(0, root)
+    try:
+        os.chdir(root)
+        factory = getattr(import_module("mini_behavior.envs." + module), name)
+    finally:
+        sys.path.remove(root)
+        os.chdir(previous)
+    if family != "printer" or "printer_rc" not in reset:
+        return factory
+
+    import numpy as np
+
+    class FixedPrinter(factory):
+        def _gen_objs(self):
+            for kind in ("table", "printer"):
+                obj = self.objs[kind][0]
+                row, col = reset[kind + "_rc"]
+                self.put_obj(obj, col, row)
+                self.get_room(0, 0).objs.append(obj)
+
+        def place_agent(self, *args, **kwargs):
+            self.agent_pos = np.array(reset["agent_rc"][::-1])
+            self.agent_dir = reset["direction"]
+            return self.agent_pos
+
+    return FixedPrinter
+
+
+def native_minibehavior(ep, records, reset):
+    import numpy as np
+
+    family, view = ep.task.split("_")
+    factory = minibehavior_factory(family, reset)
     seed, size = reset["seed"], reset["room_size"]
     if type(seed) is not int or type(size) is not int or size <= 0:
         raise ValueError("Invalid MiniBehavior reset specification")
@@ -520,8 +557,16 @@ def native_minibehavior(ep, records, reset):
             )
         env.set_render_mode("rgb_array")
         env.highlight = view == "ego"
+        image = env.render()
+        if ep.task == "hamburger_ego" and reset.get("border_normalized"):
+            env.highlight = False
+            plain = env.render().copy()
+            env.highlight = True
+            tile = image.shape[0] // size
+            plain[tile:-tile, tile:-tile] = image[tile:-tile, tile:-tile]
+            image = plain
         with Image.open(ep.frames[0]) as original:
-            if not np.array_equal(np.asarray(original.convert("RGB")), env.render()):
+            if not np.array_equal(np.asarray(original.convert("RGB")), image):
                 raise ValueError(
                     "Native reset does not reproduce the released initial RGB"
                 )
