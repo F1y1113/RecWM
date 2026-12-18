@@ -13,9 +13,9 @@
   Jiachen Li<sup>3</sup>,
   Karen Leung<sup>1</sup>,
   Zhi-Qi Cheng<sup>1,†</sup><br>
-  <sup>1</sup>University of Washington &nbsp;&nbsp;
-  <sup>2</sup>Microsoft Research &nbsp;&nbsp;
-  <sup>3</sup>Georgia Institute of Technology<br>
+  <nobr><sup>1</sup>&nbsp;<img src="assets/uw.png" height="16" align="absmiddle" alt="">&nbsp;University&nbsp;of&nbsp;Washington</nobr> &nbsp;&nbsp;
+  <nobr><sup>2</sup>&nbsp;<img src="assets/microsoft.png" height="16" align="absmiddle" alt="">&nbsp;Microsoft&nbsp;Research</nobr> &nbsp;&nbsp;
+  <nobr><sup>3</sup>&nbsp;<img src="assets/gt.png" height="16" align="absmiddle" alt="">&nbsp;Georgia&nbsp;Institute&nbsp;of&nbsp;Technology</nobr><br>
   <sub><sup>*</sup>Equal contribution &nbsp;&nbsp; <sup>†</sup>Corresponding author</sub>
 </p>
 
