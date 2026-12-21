@@ -21,7 +21,7 @@
 
 <p align="center">
   <a href="https://arxiv.org/abs/2611.41827"><img src="https://img.shields.io/badge/arXiv-2611.41827-b31b1b?style=flat-square&amp;logo=arxiv&amp;logoColor=white" alt="arXiv 2611.41827"></a>
-  <img src="https://img.shields.io/badge/Project-Coming_Soon-1f6feb?style=flat-square" alt="Project page: coming soon">
+  <a href="https://github.com/F1y1113/RecWM"><img src="https://img.shields.io/badge/Project-RecWM-1f6feb?style=flat-square" alt="RecWM GitHub repository"></a>
   <img src="https://img.shields.io/badge/Hugging_Face-Coming_Soon-ffd21e?style=flat-square&amp;logo=huggingface&amp;logoColor=black" alt="Hugging Face: coming soon">
 </p>
 
